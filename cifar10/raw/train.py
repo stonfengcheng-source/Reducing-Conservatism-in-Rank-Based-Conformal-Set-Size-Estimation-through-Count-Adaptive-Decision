@@ -98,7 +98,7 @@ def main():
     parser.add_argument('mode',choices=['smoke','full'])
     args=parser.parse_args()
     if not torch.cuda.is_available():
-        raise RuntimeError('CUDA not available. Check NVIDIA driver and setup.bat.')
+        raise RuntimeError('CUDA not available. Check NVIDIA driver and CUDA-enabled PyTorch installation.')
     data=ROOT/'data'
     base=[transforms.ToTensor(),transforms.Normalize(MEAN,STD)]
     train=datasets.CIFAR10(data,train=True,download=True,

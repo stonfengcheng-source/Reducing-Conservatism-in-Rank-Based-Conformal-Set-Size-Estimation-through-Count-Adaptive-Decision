@@ -9,3 +9,6 @@ cifar10/recheck/
 *.pth
 *.zip
 .env
+
+cifar10/raw/outputs/
+cifar10/raw/smoke_outputs/
