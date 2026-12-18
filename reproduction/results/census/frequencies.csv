@@ -1,0 +1,1792 @@
+suite,dataset,model,source_n,K,tied_truth,ranks
+cv-multiclass,c10,densenet40,10000,10,0,9242 508 147 58 18 13 10 3 1 0
+cv-multiclass,c10,lenet5,10000,10,0,7274 1367 608 330 188 102 57 36 27 11
+cv-multiclass,c10,resnet_wide32,10000,10,0,9393 407 126 42 15 8 2 4 2 1
+cv-multiclass,c10,resnet110,10000,10,0,9356 442 125 41 12 9 7 7 1 0
+cv-multiclass,c10,resnet110_SD,10000,10,0,9404 429 98 38 18 6 4 2 1 0
+cv-multiclass,c100,densenet40,10000,100,0,7000 1174 498 270 208 116 106 77 71 52 39 45 36 28 23 21 16 20 17 14 17 11 11 7 10 8 4 3 4 7 11 4 5 3 5 2 6 3 2 4 2 3 1 4 2 2 3 2 1 2 1 1 2 1 1 1 1 1 0 0 0 1 0 1 0 0 0 0 0 0 0 1 1 0 2 1 0 0 0 1 0 0 0 0 0 1 0 1 0 0 0 0 0 1 0 0 0 0 0 0
+cv-multiclass,c100,lenet5,10000,100,0,3359 1231 812 541 411 332 271 232 191 186 155 130 131 122 117 89 96 95 85 63 58 57 74 52 56 48 47 55 59 33 36 45 47 34 15 32 30 28 19 26 31 25 23 19 23 23 19 19 9 16 11 10 16 14 17 19 10 9 9 12 5 13 13 9 9 6 9 10 8 5 5 0 8 6 3 4 4 9 1 6 2 2 4 3 2 2 4 2 2 0 2 0 0 4 0 0 1 3 0 0
+cv-multiclass,c100,resnet_wide32,10000,100,0,7382 1011 444 243 179 123 83 68 45 44 40 37 31 25 29 15 13 20 8 12 13 9 13 6 8 7 5 2 4 7 4 3 5 3 4 5 1 3 3 0 4 2 3 3 0 3 3 0 3 1 0 2 0 2 1 1 3 0 0 0 0 0 0 2 1 2 1 0 1 0 0 0 0 0 0 2 1 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0
+cv-multiclass,c100,resnet110,10000,100,0,7148 1077 478 224 168 127 93 67 68 54 47 42 32 32 21 30 18 20 15 13 19 14 11 7 13 9 5 7 7 12 8 6 3 8 4 4 3 3 8 5 2 2 4 1 3 2 4 2 4 3 3 0 1 3 3 1 1 1 1 2 0 0 1 0 1 2 2 1 3 1 3 0 2 1 1 1 1 0 1 0 1 0 1 1 0 0 0 1 0 0 0 0 0 2 0 0 0 0 0 0
+cv-multiclass,c100,resnet110_SD,10000,100,0,7283 1082 488 289 169 125 68 58 44 49 42 34 22 29 16 23 21 13 17 8 9 12 3 8 9 2 5 4 5 3 5 3 4 4 4 2 2 1 2 2 4 2 2 0 2 1 1 2 0 1 1 2 1 1 0 0 1 2 1 2 1 0 1 0 0 1 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cv-multiclass,birds,resnet50,2897,200,0,2119 341 138 57 40 28 22 17 15 9 11 12 5 4 7 5 4 3 1 9 1 6 2 1 1 5 3 0 4 0 2 0 0 1 0 1 0 1 0 0 0 0 2 2 0 0 0 2 1 0 1 0 0 0 0 1 0 1 0 0 0 0 0 0 0 2 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cv-multiclass,SVHN,resnet152_SD,26032,10,0,25551 279 76 30 27 25 17 9 5 13
+cv-multiclass,derma,beit,2005,7,0,1503 269 130 46 28 20 9
+cv-multiclass,derma,convnext,2005,7,0,1770 163 38 13 8 9 4
+cv-multiclass,derma,resnet50,2005,7,0,1757 167 43 17 13 4 4
+cv-multiclass,derma,vit,2005,7,0,1444 278 151 59 42 15 16
+cv-multiclass,oct,beit,1000,4,0,726 210 52 12
+cv-multiclass,oct,convnext,1000,4,0,877 111 10 2
+cv-multiclass,oct,resnet50,1000,4,0,874 118 7 1
+cv-multiclass,oct,vit,1000,4,0,700 200 71 29
+tabarena-multiclass,MIC,TabPFN-v2.6,567,8,0,503 21 11 12 10 5 1 4
+tabarena-multiclass,SDSS17,TabPFN-v2.6,26018,3,0,25470 546 2
+tabarena-multiclass,anneal,TabPFN-v2.6,300,5,0,299 0 1 0 0
+tabarena-multiclass,hiva_agnostic,TabPFN-v2.6,1282,3,0,1237 31 14
+tabarena-multiclass,maternal_health_risk,TabPFN-v2.6,338,3,0,298 31 9
+tabarena-multiclass,splice,TabPFN-v2.6,1064,3,0,1039 22 3
+tabarena-multiclass,students_dropout_and_academic_success,TabPFN-v2.6,1475,3,0,1152 232 91
+tabarena-multiclass,website_phishing,TabPFN-v2.6,451,3,0,420 30 1
+tabarena-multiclass,MIC,TabICLv2,567,8,0,506 18 10 9 10 7 3 4
+tabarena-multiclass,SDSS17,TabICLv2,26018,3,0,25458 560 0
+tabarena-multiclass,anneal,TabICLv2,300,5,0,298 1 1 0 0
+tabarena-multiclass,hiva_agnostic,TabICLv2,1282,3,0,1237 27 18
+tabarena-multiclass,maternal_health_risk,TabICLv2,338,3,0,300 30 8
+tabarena-multiclass,splice,TabICLv2,1064,3,0,1044 18 2
+tabarena-multiclass,students_dropout_and_academic_success,TabICLv2,1475,3,1,1151 237 87
+tabarena-multiclass,website_phishing,TabICLv2,451,3,0,420 30 1
+tabarena-multiclass,MIC,RealTabPFN-v2.5,567,8,0,504 22 10 10 10 4 4 3
+tabarena-multiclass,SDSS17,RealTabPFN-v2.5,26018,3,0,25494 524 0
+tabarena-multiclass,anneal,RealTabPFN-v2.5,300,5,0,299 0 0 1 0
+tabarena-multiclass,hiva_agnostic,RealTabPFN-v2.5,1282,3,0,1237 31 14
+tabarena-multiclass,maternal_health_risk,RealTabPFN-v2.5,338,3,0,295 33 10
+tabarena-multiclass,splice,RealTabPFN-v2.5,1064,3,0,1036 25 3
+tabarena-multiclass,students_dropout_and_academic_success,RealTabPFN-v2.5,1475,3,3,1162 224 89
+tabarena-multiclass,website_phishing,RealTabPFN-v2.5,451,3,0,418 32 1
+tabarena-multiclass,MIC,TabICL_GPU,567,8,0,502 24 9 7 8 10 7 0
+tabarena-multiclass,SDSS17,TabICL_GPU,26018,3,0,25407 611 0
+tabarena-multiclass,anneal,TabICL_GPU,300,5,0,296 3 1 0 0
+tabarena-multiclass,maternal_health_risk,TabICL_GPU,338,3,0,300 29 9
+tabarena-multiclass,splice,TabICL_GPU,1064,3,0,1011 50 3
+tabarena-multiclass,students_dropout_and_academic_success,TabICL_GPU,1475,3,0,1131 256 88
+tabarena-multiclass,website_phishing,TabICL_GPU,451,3,0,420 31 0
+tabarena-multiclass,MIC,LimiX_GPU,567,8,0,503 23 4 8 9 10 6 4
+tabarena-multiclass,anneal,LimiX_GPU,300,5,0,299 0 1 0 0
+tabarena-multiclass,hiva_agnostic,LimiX_GPU,1282,3,0,1237 29 16
+tabarena-multiclass,maternal_health_risk,LimiX_GPU,338,3,0,302 27 9
+tabarena-multiclass,splice,LimiX_GPU,1064,3,0,1043 18 3
+tabarena-multiclass,students_dropout_and_academic_success,LimiX_GPU,1475,3,0,1147 239 89
+tabarena-multiclass,website_phishing,LimiX_GPU,451,3,0,418 30 3
+tabarena-multiclass,MIC,TabM_GPU,567,8,0,505 18 15 6 10 6 6 1
+tabarena-multiclass,SDSS17,TabM_GPU,26018,3,0,25346 670 2
+tabarena-multiclass,anneal,TabM_GPU,300,5,0,299 0 0 1 0
+tabarena-multiclass,hiva_agnostic,TabM_GPU,1282,3,0,1237 31 14
+tabarena-multiclass,maternal_health_risk,TabM_GPU,338,3,0,288 42 8
+tabarena-multiclass,splice,TabM_GPU,1064,3,0,1033 28 3
+tabarena-multiclass,students_dropout_and_academic_success,TabM_GPU,1475,3,0,1140 243 92
+tabarena-multiclass,website_phishing,TabM_GPU,451,3,0,416 34 1
+tabarena-multiclass,MIC,RealMLP_GPU,567,8,0,508 14 9 10 6 7 9 4
+tabarena-multiclass,SDSS17,RealMLP_GPU,26018,3,0,25334 684 0
+tabarena-multiclass,anneal,RealMLP_GPU,300,5,0,297 2 1 0 0
+tabarena-multiclass,hiva_agnostic,RealMLP_GPU,1282,3,0,1237 30 15
+tabarena-multiclass,maternal_health_risk,RealMLP_GPU,338,3,0,291 39 8
+tabarena-multiclass,splice,RealMLP_GPU,1064,3,0,1037 25 2
+tabarena-multiclass,students_dropout_and_academic_success,RealMLP_GPU,1475,3,0,1157 230 88
+tabarena-multiclass,website_phishing,RealMLP_GPU,451,3,0,417 33 1
+tabarena-multiclass,MIC,BetaTabPFN_GPU,567,8,0,504 20 8 8 8 11 5 3
+tabarena-multiclass,SDSS17,BetaTabPFN_GPU,26018,3,0,25253 759 6
+tabarena-multiclass,anneal,BetaTabPFN_GPU,300,5,0,297 1 1 1 0
+tabarena-multiclass,hiva_agnostic,BetaTabPFN_GPU,1282,3,0,1237 31 14
+tabarena-multiclass,maternal_health_risk,BetaTabPFN_GPU,338,3,0,272 55 11
+tabarena-multiclass,splice,BetaTabPFN_GPU,1064,3,0,1033 30 1
+tabarena-multiclass,students_dropout_and_academic_success,BetaTabPFN_GPU,1475,3,0,1138 231 106
+tabarena-multiclass,website_phishing,BetaTabPFN_GPU,451,3,0,414 36 1
+tabarena-multiclass,MIC,ModernNCA_GPU,567,8,0,504 19 12 9 8 5 6 4
+tabarena-multiclass,SDSS17,ModernNCA_GPU,26018,3,0,25406 609 3
+tabarena-multiclass,anneal,ModernNCA_GPU,300,5,0,299 0 1 0 0
+tabarena-multiclass,hiva_agnostic,ModernNCA_GPU,1282,3,0,1237 31 14
+tabarena-multiclass,maternal_health_risk,ModernNCA_GPU,338,3,0,286 44 8
+tabarena-multiclass,splice,ModernNCA_GPU,1064,3,0,1035 27 2
+tabarena-multiclass,students_dropout_and_academic_success,ModernNCA_GPU,1475,3,0,1144 245 86
+tabarena-multiclass,website_phishing,ModernNCA_GPU,451,3,0,415 35 1
+tabarena-multiclass,MIC,Mitra_GPU,567,8,0,503 21 10 10 8 5 5 5
+tabarena-multiclass,anneal,Mitra_GPU,300,5,0,299 0 0 1 0
+tabarena-multiclass,maternal_health_risk,Mitra_GPU,338,3,0,301 28 9
+tabarena-multiclass,splice,Mitra_GPU,1064,3,0,1035 26 3
+tabarena-multiclass,students_dropout_and_academic_success,Mitra_GPU,1475,3,0,1143 230 102
+tabarena-multiclass,website_phishing,Mitra_GPU,451,3,0,420 30 1
+tabarena-multiclass,MIC,TabDPT_GPU,567,8,0,502 23 7 7 11 7 7 3
+tabarena-multiclass,SDSS17,TabDPT_GPU,26018,3,0,25365 644 9
+tabarena-multiclass,anneal,TabDPT_GPU,300,5,0,298 1 0 1 0
+tabarena-multiclass,hiva_agnostic,TabDPT_GPU,1282,3,0,1237 31 14
+tabarena-multiclass,maternal_health_risk,TabDPT_GPU,338,3,0,297 32 9
+tabarena-multiclass,splice,TabDPT_GPU,1064,3,1,993 67 4
+tabarena-multiclass,students_dropout_and_academic_success,TabDPT_GPU,1475,3,1,1129 245 101
+tabarena-multiclass,website_phishing,TabDPT_GPU,451,3,0,419 31 1
+tabrepo-multiclass,Diabetes130US,CatBoost,10177,3,0,6340 2808 1029
+tabrepo-multiclass,Diabetes130US,ExtraTrees,10177,3,0,6216 2903 1058
+tabrepo-multiclass,Diabetes130US,LightGBM,10177,3,0,6318 2822 1037
+tabrepo-multiclass,Diabetes130US,LinearModel,10177,3,0,6037 3044 1096
+tabrepo-multiclass,Diabetes130US,NeuralNetFastAI,10177,3,0,6286 2830 1061
+tabrepo-multiclass,Diabetes130US,NeuralNetTorch,10177,3,0,6174 2947 1056
+tabrepo-multiclass,Diabetes130US,RandomForest,10177,3,0,6185 2935 1057
+tabrepo-multiclass,Diabetes130US,XGBoost,10177,3,0,6348 2808 1021
+tabrepo-multiclass,GesturePhaseSegmentationProcessed,CatBoost,988,5,0,702 182 63 26 15
+tabrepo-multiclass,GesturePhaseSegmentationProcessed,ExtraTrees,988,5,12,687 174 79 32 16
+tabrepo-multiclass,GesturePhaseSegmentationProcessed,LightGBM,988,5,0,704 172 65 34 13
+tabrepo-multiclass,GesturePhaseSegmentationProcessed,LinearModel,988,5,0,458 275 113 92 50
+tabrepo-multiclass,GesturePhaseSegmentationProcessed,NeuralNetFastAI,988,5,0,621 208 85 46 28
+tabrepo-multiclass,GesturePhaseSegmentationProcessed,NeuralNetTorch,988,5,0,627 207 77 43 34
+tabrepo-multiclass,GesturePhaseSegmentationProcessed,RandomForest,988,5,17,667 200 77 27 17
+tabrepo-multiclass,GesturePhaseSegmentationProcessed,XGBoost,988,5,0,703 166 72 34 13
+tabrepo-multiclass,Indian_pines,CatBoost,915,8,0,870 44 1 0 0 0 0 0
+tabrepo-multiclass,Indian_pines,ExtraTrees,915,8,0,855 58 2 0 0 0 0 0
+tabrepo-multiclass,Indian_pines,LightGBM,915,8,0,884 30 1 0 0 0 0 0
+tabrepo-multiclass,Indian_pines,LinearModel,915,8,1,847 65 0 2 0 0 0 1
+tabrepo-multiclass,Indian_pines,NeuralNetFastAI,915,8,0,885 30 0 0 0 0 0 0
+tabrepo-multiclass,Indian_pines,NeuralNetTorch,915,8,0,886 29 0 0 0 0 0 0
+tabrepo-multiclass,Indian_pines,RandomForest,915,8,2,856 58 1 0 0 0 0 0
+tabrepo-multiclass,Indian_pines,XGBoost,915,8,0,877 37 1 0 0 0 0 0
+tabrepo-multiclass,LED-display-domain-7digit,CatBoost,50,10,0,36 9 2 1 1 1 0 0 0 0
+tabrepo-multiclass,LED-display-domain-7digit,ExtraTrees,50,10,0,40 6 1 1 2 0 0 0 0 0
+tabrepo-multiclass,LED-display-domain-7digit,LightGBM,50,10,0,39 7 3 0 1 0 0 0 0 0
+tabrepo-multiclass,LED-display-domain-7digit,LinearModel,50,10,0,36 10 2 1 1 0 0 0 0 0
+tabrepo-multiclass,LED-display-domain-7digit,NeuralNetFastAI,50,10,0,36 10 2 1 1 0 0 0 0 0
+tabrepo-multiclass,LED-display-domain-7digit,NeuralNetTorch,50,10,0,36 10 2 1 1 0 0 0 0 0
+tabrepo-multiclass,LED-display-domain-7digit,RandomForest,50,10,0,36 10 1 1 2 0 0 0 0 0
+tabrepo-multiclass,LED-display-domain-7digit,XGBoost,50,10,0,36 10 2 0 2 0 0 0 0 0
+tabrepo-multiclass,MiceProtein,CatBoost,108,8,0,108 0 0 0 0 0 0 0
+tabrepo-multiclass,MiceProtein,ExtraTrees,108,8,0,108 0 0 0 0 0 0 0
+tabrepo-multiclass,MiceProtein,LightGBM,108,8,0,108 0 0 0 0 0 0 0
+tabrepo-multiclass,MiceProtein,LinearModel,108,8,0,108 0 0 0 0 0 0 0
+tabrepo-multiclass,MiceProtein,NeuralNetFastAI,108,8,0,108 0 0 0 0 0 0 0
+tabrepo-multiclass,MiceProtein,NeuralNetTorch,108,8,0,108 0 0 0 0 0 0 0
+tabrepo-multiclass,MiceProtein,RandomForest,108,8,0,102 5 0 0 1 0 0 0
+tabrepo-multiclass,MiceProtein,XGBoost,108,8,0,105 3 0 0 0 0 0 0
+tabrepo-multiclass,Traffic_violations,CatBoost,7034,3,0,5626 1408 0
+tabrepo-multiclass,Traffic_violations,ExtraTrees,7034,3,1,5560 1473 1
+tabrepo-multiclass,Traffic_violations,LightGBM,7034,3,0,5599 1433 2
+tabrepo-multiclass,Traffic_violations,LinearModel,7034,3,0,5563 1469 2
+tabrepo-multiclass,Traffic_violations,NeuralNetFastAI,7034,3,0,5580 1453 1
+tabrepo-multiclass,Traffic_violations,NeuralNetTorch,7034,3,0,5499 1512 23
+tabrepo-multiclass,Traffic_violations,RandomForest,7034,3,0,5587 1447 0
+tabrepo-multiclass,Traffic_violations,XGBoost,7034,3,0,5579 1455 0
+tabrepo-multiclass,UMIST_Faces_Cropped,CatBoost,58,20,0,58 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,UMIST_Faces_Cropped,ExtraTrees,58,20,0,58 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,UMIST_Faces_Cropped,LightGBM,58,20,0,56 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,UMIST_Faces_Cropped,LinearModel,58,20,0,56 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,UMIST_Faces_Cropped,NeuralNetFastAI,58,20,0,57 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,UMIST_Faces_Cropped,NeuralNetTorch,58,20,1,57 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+tabrepo-multiclass,UMIST_Faces_Cropped,RandomForest,58,20,0,57 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,UMIST_Faces_Cropped,XGBoost,58,20,0,53 3 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,analcatdata_authorship,CatBoost,85,4,0,83 2 0 0
+tabrepo-multiclass,analcatdata_authorship,ExtraTrees,85,4,0,83 1 1 0
+tabrepo-multiclass,analcatdata_authorship,LightGBM,85,4,0,84 1 0 0
+tabrepo-multiclass,analcatdata_authorship,LinearModel,85,4,0,84 1 0 0
+tabrepo-multiclass,analcatdata_authorship,NeuralNetFastAI,85,4,0,84 1 0 0
+tabrepo-multiclass,analcatdata_authorship,NeuralNetTorch,85,4,0,84 0 1 0
+tabrepo-multiclass,analcatdata_authorship,RandomForest,85,4,0,81 3 1 0
+tabrepo-multiclass,analcatdata_authorship,XGBoost,85,4,0,84 1 0 0
+tabrepo-multiclass,analcatdata_dmft,CatBoost,80,6,0,19 16 16 12 9 8
+tabrepo-multiclass,analcatdata_dmft,ExtraTrees,80,6,0,19 20 12 12 12 5
+tabrepo-multiclass,analcatdata_dmft,LightGBM,80,6,0,16 27 15 7 10 5
+tabrepo-multiclass,analcatdata_dmft,LinearModel,80,6,0,19 22 13 10 8 8
+tabrepo-multiclass,analcatdata_dmft,NeuralNetFastAI,80,6,0,14 23 17 11 10 5
+tabrepo-multiclass,analcatdata_dmft,NeuralNetTorch,80,6,0,20 17 14 16 8 5
+tabrepo-multiclass,analcatdata_dmft,RandomForest,80,6,0,18 21 14 12 10 5
+tabrepo-multiclass,analcatdata_dmft,XGBoost,80,6,0,22 17 11 12 9 9
+tabrepo-multiclass,artificial-characters,CatBoost,1022,10,0,981 30 5 4 0 2 0 0 0 0
+tabrepo-multiclass,artificial-characters,ExtraTrees,1022,10,2,977 32 5 6 2 0 0 0 0 0
+tabrepo-multiclass,artificial-characters,LightGBM,1022,10,0,982 31 3 2 2 2 0 0 0 0
+tabrepo-multiclass,artificial-characters,LinearModel,1022,10,0,338 266 129 86 68 36 35 33 21 10
+tabrepo-multiclass,artificial-characters,NeuralNetFastAI,1022,10,0,721 227 40 20 10 3 1 0 0 0
+tabrepo-multiclass,artificial-characters,NeuralNetTorch,1022,10,0,733 220 39 19 8 2 1 0 0 0
+tabrepo-multiclass,artificial-characters,RandomForest,1022,10,2,977 30 5 8 0 2 0 0 0 0
+tabrepo-multiclass,artificial-characters,XGBoost,1022,10,0,986 25 5 0 6 0 0 0 0 0
+tabrepo-multiclass,autoUniv-au6-750,CatBoost,75,8,0,16 20 5 6 10 4 7 7
+tabrepo-multiclass,autoUniv-au6-750,ExtraTrees,75,8,0,18 15 9 7 6 8 7 5
+tabrepo-multiclass,autoUniv-au6-750,LightGBM,75,8,0,27 7 9 8 5 7 6 6
+tabrepo-multiclass,autoUniv-au6-750,LinearModel,75,8,0,13 8 14 10 8 5 9 8
+tabrepo-multiclass,autoUniv-au6-750,NeuralNetFastAI,75,8,0,17 15 11 9 2 4 8 9
+tabrepo-multiclass,autoUniv-au6-750,NeuralNetTorch,75,8,0,16 16 9 9 6 8 6 5
+tabrepo-multiclass,autoUniv-au6-750,RandomForest,75,8,0,29 10 7 6 4 6 6 7
+tabrepo-multiclass,autoUniv-au6-750,XGBoost,75,8,0,30 7 5 5 11 4 4 9
+tabrepo-multiclass,autoUniv-au7-1100,CatBoost,110,5,0,48 27 18 9 8
+tabrepo-multiclass,autoUniv-au7-1100,ExtraTrees,110,5,0,42 26 26 10 6
+tabrepo-multiclass,autoUniv-au7-1100,LightGBM,110,5,0,44 33 17 11 5
+tabrepo-multiclass,autoUniv-au7-1100,LinearModel,110,5,0,41 21 25 13 10
+tabrepo-multiclass,autoUniv-au7-1100,NeuralNetFastAI,110,5,0,40 29 20 13 8
+tabrepo-multiclass,autoUniv-au7-1100,NeuralNetTorch,110,5,0,41 30 20 10 9
+tabrepo-multiclass,autoUniv-au7-1100,RandomForest,110,5,0,43 25 23 9 10
+tabrepo-multiclass,autoUniv-au7-1100,XGBoost,110,5,0,43 37 17 7 6
+tabrepo-multiclass,autoUniv-au7-700,CatBoost,70,3,0,36 23 11
+tabrepo-multiclass,autoUniv-au7-700,ExtraTrees,70,3,0,31 29 10
+tabrepo-multiclass,autoUniv-au7-700,LightGBM,70,3,0,34 26 10
+tabrepo-multiclass,autoUniv-au7-700,LinearModel,70,3,0,25 22 23
+tabrepo-multiclass,autoUniv-au7-700,NeuralNetFastAI,70,3,0,33 22 15
+tabrepo-multiclass,autoUniv-au7-700,NeuralNetTorch,70,3,0,30 23 17
+tabrepo-multiclass,autoUniv-au7-700,RandomForest,70,3,0,37 27 6
+tabrepo-multiclass,autoUniv-au7-700,XGBoost,70,3,0,35 25 10
+tabrepo-multiclass,balance-scale,CatBoost,63,3,0,61 0 2
+tabrepo-multiclass,balance-scale,ExtraTrees,63,3,0,56 2 5
+tabrepo-multiclass,balance-scale,LightGBM,63,3,0,61 2 0
+tabrepo-multiclass,balance-scale,LinearModel,63,3,0,56 2 5
+tabrepo-multiclass,balance-scale,NeuralNetFastAI,63,3,0,62 1 0
+tabrepo-multiclass,balance-scale,NeuralNetTorch,63,3,0,63 0 0
+tabrepo-multiclass,balance-scale,RandomForest,63,3,0,57 0 6
+tabrepo-multiclass,balance-scale,XGBoost,63,3,0,60 0 3
+tabrepo-multiclass,baseball,CatBoost,134,3,0,129 3 2
+tabrepo-multiclass,baseball,ExtraTrees,134,3,0,129 3 2
+tabrepo-multiclass,baseball,LightGBM,134,3,0,128 5 1
+tabrepo-multiclass,baseball,LinearModel,134,3,0,128 4 2
+tabrepo-multiclass,baseball,NeuralNetFastAI,134,3,0,127 5 2
+tabrepo-multiclass,baseball,NeuralNetTorch,134,3,0,126 6 2
+tabrepo-multiclass,baseball,RandomForest,134,3,0,129 3 2
+tabrepo-multiclass,baseball,XGBoost,134,3,0,129 4 1
+tabrepo-multiclass,car,CatBoost,173,4,0,173 0 0 0
+tabrepo-multiclass,car,ExtraTrees,173,4,0,172 0 1 0
+tabrepo-multiclass,car,LightGBM,173,4,0,173 0 0 0
+tabrepo-multiclass,car,LinearModel,173,4,0,158 15 0 0
+tabrepo-multiclass,car,NeuralNetFastAI,173,4,0,173 0 0 0
+tabrepo-multiclass,car,NeuralNetTorch,173,4,0,173 0 0 0
+tabrepo-multiclass,car,RandomForest,173,4,0,170 2 1 0
+tabrepo-multiclass,car,XGBoost,173,4,0,173 0 0 0
+tabrepo-multiclass,cardiotocography,CatBoost,213,10,0,213 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,cardiotocography,ExtraTrees,213,10,0,213 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,cardiotocography,LightGBM,213,10,0,213 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,cardiotocography,LinearModel,213,10,0,213 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,cardiotocography,NeuralNetFastAI,213,10,0,213 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,cardiotocography,NeuralNetTorch,213,10,0,213 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,cardiotocography,RandomForest,213,10,0,213 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,cardiotocography,XGBoost,213,10,0,213 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,cmc,CatBoost,148,3,0,88 32 28
+tabrepo-multiclass,cmc,ExtraTrees,148,3,0,86 37 25
+tabrepo-multiclass,cmc,LightGBM,148,3,0,80 45 23
+tabrepo-multiclass,cmc,LinearModel,148,3,0,89 33 26
+tabrepo-multiclass,cmc,NeuralNetFastAI,148,3,0,88 39 21
+tabrepo-multiclass,cmc,NeuralNetTorch,148,3,0,92 33 23
+tabrepo-multiclass,cmc,RandomForest,148,3,0,87 34 27
+tabrepo-multiclass,cmc,XGBoost,148,3,0,86 32 30
+tabrepo-multiclass,cnae-9,CatBoost,108,9,0,103 2 0 1 0 1 1 0 0
+tabrepo-multiclass,cnae-9,ExtraTrees,108,9,0,104 2 1 0 0 1 0 0 0
+tabrepo-multiclass,cnae-9,LightGBM,108,9,0,104 2 0 0 2 0 0 0 0
+tabrepo-multiclass,cnae-9,LinearModel,108,9,0,102 5 0 0 1 0 0 0 0
+tabrepo-multiclass,cnae-9,NeuralNetFastAI,108,9,0,103 3 0 2 0 0 0 0 0
+tabrepo-multiclass,cnae-9,NeuralNetTorch,108,9,0,104 2 0 1 0 1 0 0 0
+tabrepo-multiclass,cnae-9,RandomForest,108,9,1,103 3 1 0 0 0 0 1 0
+tabrepo-multiclass,cnae-9,XGBoost,108,9,0,101 2 4 0 0 0 1 0 0
+tabrepo-multiclass,collins,CatBoost,100,30,0,28 19 15 9 6 5 6 2 3 2 1 2 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,collins,ExtraTrees,100,30,0,22 19 16 8 7 11 3 4 5 0 1 2 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,collins,LightGBM,100,30,0,29 17 11 13 5 6 5 2 3 1 1 2 1 1 0 0 0 1 1 0 0 1 0 0 0 0 0 0 0 0
+tabrepo-multiclass,collins,LinearModel,100,30,0,34 15 9 8 5 6 4 6 2 3 2 2 1 1 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,collins,NeuralNetFastAI,100,30,0,36 10 14 12 5 4 4 7 1 3 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,collins,NeuralNetTorch,100,30,0,35 15 11 10 8 5 5 2 2 0 2 3 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,collins,RandomForest,100,30,0,26 18 8 14 8 4 8 3 1 2 1 3 1 2 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,collins,XGBoost,100,30,0,25 16 15 8 11 1 9 3 4 0 2 2 1 0 1 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,connect-4,CatBoost,6756,3,0,5902 614 240
+tabrepo-multiclass,connect-4,ExtraTrees,6756,3,0,5549 795 412
+tabrepo-multiclass,connect-4,LightGBM,6756,3,0,5903 616 237
+tabrepo-multiclass,connect-4,LinearModel,6756,3,0,5127 1070 559
+tabrepo-multiclass,connect-4,NeuralNetFastAI,6756,3,0,5974 564 218
+tabrepo-multiclass,connect-4,NeuralNetTorch,6756,3,0,5935 592 229
+tabrepo-multiclass,connect-4,RandomForest,6756,3,0,5490 838 428
+tabrepo-multiclass,connect-4,XGBoost,6756,3,0,5895 625 236
+tabrepo-multiclass,dilbert,CatBoost,1000,5,0,980 17 3 0 0
+tabrepo-multiclass,dilbert,ExtraTrees,1000,5,1,974 21 4 1 0
+tabrepo-multiclass,dilbert,LightGBM,1000,5,0,991 8 1 0 0
+tabrepo-multiclass,dilbert,LinearModel,1000,5,0,938 58 4 0 0
+tabrepo-multiclass,dilbert,NeuralNetFastAI,1000,5,0,988 12 0 0 0
+tabrepo-multiclass,dilbert,NeuralNetTorch,1000,5,0,993 7 0 0 0
+tabrepo-multiclass,dilbert,RandomForest,1000,5,2,952 42 5 1 0
+tabrepo-multiclass,dilbert,XGBoost,1000,5,0,985 14 1 0 0
+tabrepo-multiclass,dna,CatBoost,319,3,0,307 12 0
+tabrepo-multiclass,dna,ExtraTrees,319,3,0,303 15 1
+tabrepo-multiclass,dna,LightGBM,319,3,0,307 11 1
+tabrepo-multiclass,dna,LinearModel,319,3,0,296 22 1
+tabrepo-multiclass,dna,NeuralNetFastAI,319,3,0,302 16 1
+tabrepo-multiclass,dna,NeuralNetTorch,319,3,0,302 15 2
+tabrepo-multiclass,dna,RandomForest,319,3,0,300 17 2
+tabrepo-multiclass,dna,XGBoost,319,3,0,308 10 1
+tabrepo-multiclass,eucalyptus,CatBoost,74,5,0,51 15 8 0 0
+tabrepo-multiclass,eucalyptus,ExtraTrees,74,5,0,49 21 3 0 1
+tabrepo-multiclass,eucalyptus,LightGBM,74,5,0,49 19 6 0 0
+tabrepo-multiclass,eucalyptus,LinearModel,74,5,0,47 22 4 1 0
+tabrepo-multiclass,eucalyptus,NeuralNetFastAI,74,5,0,52 19 3 0 0
+tabrepo-multiclass,eucalyptus,NeuralNetTorch,74,5,0,48 23 3 0 0
+tabrepo-multiclass,eucalyptus,RandomForest,74,5,0,50 16 7 1 0
+tabrepo-multiclass,eucalyptus,XGBoost,74,5,0,50 16 7 1 0
+tabrepo-multiclass,eye_movements,CatBoost,1094,3,0,809 232 53
+tabrepo-multiclass,eye_movements,ExtraTrees,1094,3,4,841 208 45
+tabrepo-multiclass,eye_movements,LightGBM,1094,3,0,879 178 37
+tabrepo-multiclass,eye_movements,LinearModel,1094,3,0,553 404 137
+tabrepo-multiclass,eye_movements,NeuralNetFastAI,1094,3,0,727 295 72
+tabrepo-multiclass,eye_movements,NeuralNetTorch,1094,3,0,755 275 64
+tabrepo-multiclass,eye_movements,RandomForest,1094,3,4,782 253 59
+tabrepo-multiclass,eye_movements,XGBoost,1094,3,0,844 206 44
+tabrepo-multiclass,fabert,CatBoost,824,7,0,608 118 48 25 14 9 2
+tabrepo-multiclass,fabert,ExtraTrees,824,7,0,587 134 58 22 16 7 0
+tabrepo-multiclass,fabert,LightGBM,824,7,0,588 130 57 29 12 8 0
+tabrepo-multiclass,fabert,LinearModel,824,7,1,524 146 67 43 24 16 4
+tabrepo-multiclass,fabert,NeuralNetFastAI,824,7,0,585 123 56 34 16 8 2
+tabrepo-multiclass,fabert,NeuralNetTorch,824,7,0,579 131 56 33 20 3 2
+tabrepo-multiclass,fabert,RandomForest,824,7,1,581 138 55 33 8 8 1
+tabrepo-multiclass,fabert,XGBoost,824,7,0,597 118 49 32 16 8 4
+tabrepo-multiclass,first-order-theorem-proving,CatBoost,612,6,0,377 112 57 31 22 13
+tabrepo-multiclass,first-order-theorem-proving,ExtraTrees,612,6,0,366 120 56 41 20 9
+tabrepo-multiclass,first-order-theorem-proving,LightGBM,612,6,0,377 111 52 41 19 12
+tabrepo-multiclass,first-order-theorem-proving,LinearModel,612,6,0,296 104 85 56 41 30
+tabrepo-multiclass,first-order-theorem-proving,NeuralNetFastAI,612,6,0,350 108 63 49 29 13
+tabrepo-multiclass,first-order-theorem-proving,NeuralNetTorch,612,6,0,348 111 71 49 19 14
+tabrepo-multiclass,first-order-theorem-proving,RandomForest,612,6,0,373 114 58 41 14 12
+tabrepo-multiclass,first-order-theorem-proving,XGBoost,612,6,0,375 116 54 33 22 12
+tabrepo-multiclass,har,CatBoost,1030,6,0,1026 4 0 0 0 0
+tabrepo-multiclass,har,ExtraTrees,1030,6,0,1017 13 0 0 0 0
+tabrepo-multiclass,har,LightGBM,1030,6,0,1030 0 0 0 0 0
+tabrepo-multiclass,har,LinearModel,1030,6,0,1020 9 1 0 0 0
+tabrepo-multiclass,har,NeuralNetFastAI,1030,6,0,1024 6 0 0 0 0
+tabrepo-multiclass,har,NeuralNetTorch,1030,6,0,1026 4 0 0 0 0
+tabrepo-multiclass,har,RandomForest,1030,6,0,1011 19 0 0 0 0
+tabrepo-multiclass,har,XGBoost,1030,6,0,1028 2 0 0 0 0
+tabrepo-multiclass,isolet,CatBoost,780,26,0,741 32 5 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,isolet,ExtraTrees,780,26,3,733 27 12 7 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,isolet,LightGBM,780,26,0,751 18 8 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,isolet,LinearModel,780,26,0,753 20 3 1 2 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,isolet,NeuralNetFastAI,780,26,0,755 21 3 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,isolet,NeuralNetTorch,780,26,0,754 20 4 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,isolet,RandomForest,780,26,3,724 34 7 9 2 0 0 2 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,isolet,XGBoost,780,26,0,746 22 8 2 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,jungle_chess_2pcs_raw_endgame_complete,CatBoost,4482,3,0,3862 607 13
+tabrepo-multiclass,jungle_chess_2pcs_raw_endgame_complete,ExtraTrees,4482,3,0,3700 724 58
+tabrepo-multiclass,jungle_chess_2pcs_raw_endgame_complete,LightGBM,4482,3,0,3882 586 14
+tabrepo-multiclass,jungle_chess_2pcs_raw_endgame_complete,LinearModel,4482,3,0,3037 991 454
+tabrepo-multiclass,jungle_chess_2pcs_raw_endgame_complete,NeuralNetFastAI,4482,3,0,4046 432 4
+tabrepo-multiclass,jungle_chess_2pcs_raw_endgame_complete,NeuralNetTorch,4482,3,0,4418 64 0
+tabrepo-multiclass,jungle_chess_2pcs_raw_endgame_complete,RandomForest,4482,3,0,3681 751 50
+tabrepo-multiclass,jungle_chess_2pcs_raw_endgame_complete,XGBoost,4482,3,0,3936 537 9
+tabrepo-multiclass,kr-vs-k,CatBoost,2806,18,0,2578 170 40 11 5 2 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,kr-vs-k,ExtraTrees,2806,18,20,2467 214 64 32 14 7 1 1 1 0 0 2 0 0 0 3 0 0
+tabrepo-multiclass,kr-vs-k,LightGBM,2806,18,0,2604 152 35 11 2 2 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,kr-vs-k,LinearModel,2806,18,0,934 581 376 319 213 142 88 68 40 16 18 6 3 0 1 0 1 0
+tabrepo-multiclass,kr-vs-k,NeuralNetFastAI,2806,18,0,2509 262 27 7 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,kr-vs-k,NeuralNetTorch,2806,18,0,2590 187 26 2 0 1 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,kr-vs-k,RandomForest,2806,18,25,2496 186 68 26 12 5 2 1 0 3 1 1 1 0 0 4 0 0
+tabrepo-multiclass,kr-vs-k,XGBoost,2806,18,0,2603 155 31 11 3 2 1 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,led24,CatBoost,320,10,0,230 51 21 9 5 3 1 0 0 0
+tabrepo-multiclass,led24,ExtraTrees,320,10,0,227 52 25 10 3 0 1 2 0 0
+tabrepo-multiclass,led24,LightGBM,320,10,0,229 50 19 14 5 2 1 0 0 0
+tabrepo-multiclass,led24,LinearModel,320,10,0,228 51 25 10 3 2 1 0 0 0
+tabrepo-multiclass,led24,NeuralNetFastAI,320,10,0,237 43 21 13 2 0 3 1 0 0
+tabrepo-multiclass,led24,NeuralNetTorch,320,10,0,236 45 22 11 2 1 2 1 0 0
+tabrepo-multiclass,led24,RandomForest,320,10,0,228 52 25 9 3 1 0 2 0 0
+tabrepo-multiclass,led24,XGBoost,320,10,0,229 49 21 13 4 2 2 0 0 0
+tabrepo-multiclass,letter,CatBoost,2000,26,0,1956 31 4 3 4 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,letter,ExtraTrees,2000,26,3,1947 42 6 3 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,letter,LightGBM,2000,26,0,1955 29 6 4 3 2 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,letter,LinearModel,2000,26,0,1590 176 55 37 29 19 14 17 11 8 9 7 4 3 3 2 2 10 3 1 0 0 0 0 0 0
+tabrepo-multiclass,letter,NeuralNetFastAI,2000,26,0,1972 22 1 3 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,letter,NeuralNetTorch,2000,26,0,1969 25 2 3 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,letter,RandomForest,2000,26,4,1935 41 12 8 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,letter,XGBoost,2000,26,0,1950 32 9 5 2 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,mfeat-factors,CatBoost,200,10,0,196 3 0 0 0 0 0 1 0 0
+tabrepo-multiclass,mfeat-factors,ExtraTrees,200,10,0,194 3 2 1 0 0 0 0 0 0
+tabrepo-multiclass,mfeat-factors,LightGBM,200,10,0,196 2 0 1 1 0 0 0 0 0
+tabrepo-multiclass,mfeat-factors,LinearModel,200,10,0,197 3 0 0 0 0 0 0 0 0
+tabrepo-multiclass,mfeat-factors,NeuralNetFastAI,200,10,0,197 2 0 0 1 0 0 0 0 0
+tabrepo-multiclass,mfeat-factors,NeuralNetTorch,200,10,0,197 2 0 0 1 0 0 0 0 0
+tabrepo-multiclass,mfeat-factors,RandomForest,200,10,0,194 4 2 0 0 0 0 0 0 0
+tabrepo-multiclass,mfeat-factors,XGBoost,200,10,0,196 3 0 0 0 1 0 0 0 0
+tabrepo-multiclass,micro-mass,CatBoost,58,20,0,56 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,micro-mass,ExtraTrees,58,20,0,56 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,micro-mass,LightGBM,58,20,0,54 4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,micro-mass,LinearModel,58,20,0,55 2 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,micro-mass,NeuralNetFastAI,58,20,0,50 6 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0
+tabrepo-multiclass,micro-mass,NeuralNetTorch,58,20,0,55 2 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,micro-mass,RandomForest,58,20,0,53 5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,micro-mass,XGBoost,58,20,0,53 3 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,microaggregation2,CatBoost,2000,5,0,1274 459 161 71 35
+tabrepo-multiclass,microaggregation2,ExtraTrees,2000,5,0,1249 459 174 73 45
+tabrepo-multiclass,microaggregation2,LightGBM,2000,5,0,1281 453 164 61 41
+tabrepo-multiclass,microaggregation2,LinearModel,2000,5,0,1162 504 194 74 66
+tabrepo-multiclass,microaggregation2,NeuralNetFastAI,2000,5,0,1303 429 170 57 41
+tabrepo-multiclass,microaggregation2,NeuralNetTorch,2000,5,0,1292 446 168 56 38
+tabrepo-multiclass,microaggregation2,RandomForest,2000,5,0,1254 443 177 78 48
+tabrepo-multiclass,microaggregation2,XGBoost,2000,5,0,1263 471 156 73 37
+tabrepo-multiclass,okcupid-stem,CatBoost,5079,3,0,3870 1058 151
+tabrepo-multiclass,okcupid-stem,ExtraTrees,5079,3,0,3786 1142 151
+tabrepo-multiclass,okcupid-stem,LightGBM,5079,3,0,3859 1077 143
+tabrepo-multiclass,okcupid-stem,LinearModel,5079,3,0,3838 1089 152
+tabrepo-multiclass,okcupid-stem,NeuralNetFastAI,5079,3,0,3857 1079 143
+tabrepo-multiclass,okcupid-stem,NeuralNetTorch,5079,3,0,3870 1060 149
+tabrepo-multiclass,okcupid-stem,RandomForest,5079,3,0,3785 1142 152
+tabrepo-multiclass,okcupid-stem,XGBoost,5079,3,0,3864 1070 145
+tabrepo-multiclass,optdigits,CatBoost,562,10,0,554 5 2 1 0 0 0 0 0 0
+tabrepo-multiclass,optdigits,ExtraTrees,562,10,0,554 5 3 0 0 0 0 0 0 0
+tabrepo-multiclass,optdigits,LightGBM,562,10,0,556 3 3 0 0 0 0 0 0 0
+tabrepo-multiclass,optdigits,LinearModel,562,10,0,544 18 0 0 0 0 0 0 0 0
+tabrepo-multiclass,optdigits,NeuralNetFastAI,562,10,0,557 5 0 0 0 0 0 0 0 0
+tabrepo-multiclass,optdigits,NeuralNetTorch,562,10,0,558 3 1 0 0 0 0 0 0 0
+tabrepo-multiclass,optdigits,RandomForest,562,10,0,545 16 0 0 1 0 0 0 0 0
+tabrepo-multiclass,optdigits,XGBoost,562,10,0,550 8 3 1 0 0 0 0 0 0
+tabrepo-multiclass,page-blocks,CatBoost,548,5,0,532 13 2 0 1
+tabrepo-multiclass,page-blocks,ExtraTrees,548,5,1,535 9 3 0 1
+tabrepo-multiclass,page-blocks,LightGBM,548,5,0,533 12 2 1 0
+tabrepo-multiclass,page-blocks,LinearModel,548,5,0,530 17 0 1 0
+tabrepo-multiclass,page-blocks,NeuralNetFastAI,548,5,0,530 14 3 1 0
+tabrepo-multiclass,page-blocks,NeuralNetTorch,548,5,0,535 9 3 1 0
+tabrepo-multiclass,page-blocks,RandomForest,548,5,1,534 9 4 0 1
+tabrepo-multiclass,page-blocks,XGBoost,548,5,0,534 11 2 1 0
+tabrepo-multiclass,pendigits,CatBoost,1100,10,0,1097 3 0 0 0 0 0 0 0 0
+tabrepo-multiclass,pendigits,ExtraTrees,1100,10,1,1094 5 1 0 0 0 0 0 0 0
+tabrepo-multiclass,pendigits,LightGBM,1100,10,0,1095 5 0 0 0 0 0 0 0 0
+tabrepo-multiclass,pendigits,LinearModel,1100,10,0,1054 35 10 1 0 0 0 0 0 0
+tabrepo-multiclass,pendigits,NeuralNetFastAI,1100,10,0,1098 2 0 0 0 0 0 0 0 0
+tabrepo-multiclass,pendigits,NeuralNetTorch,1100,10,0,1096 4 0 0 0 0 0 0 0 0
+tabrepo-multiclass,pendigits,RandomForest,1100,10,1,1090 9 1 0 0 0 0 0 0 0
+tabrepo-multiclass,pendigits,XGBoost,1100,10,0,1092 8 0 0 0 0 0 0 0 0
+tabrepo-multiclass,robert,CatBoost,1000,10,0,552 173 92 69 32 32 20 15 11 4
+tabrepo-multiclass,robert,ExtraTrees,1000,10,2,476 185 101 66 55 35 27 22 23 10
+tabrepo-multiclass,robert,LightGBM,1000,10,0,559 192 86 54 37 27 21 13 6 5
+tabrepo-multiclass,robert,LinearModel,1000,10,5,374 171 127 101 69 36 44 37 27 14
+tabrepo-multiclass,robert,NeuralNetFastAI,1000,10,0,475 204 114 61 39 39 27 16 18 7
+tabrepo-multiclass,robert,NeuralNetTorch,1000,10,0,500 191 100 69 39 37 25 18 13 8
+tabrepo-multiclass,robert,RandomForest,1000,10,2,481 184 89 67 53 36 41 25 15 9
+tabrepo-multiclass,robert,XGBoost,1000,10,0,520 198 88 78 41 29 18 13 13 2
+tabrepo-multiclass,satimage,CatBoost,643,6,0,589 46 8 0 0 0
+tabrepo-multiclass,satimage,ExtraTrees,643,6,0,590 44 8 1 0 0
+tabrepo-multiclass,satimage,LightGBM,643,6,0,590 44 8 1 0 0
+tabrepo-multiclass,satimage,LinearModel,643,6,0,551 78 11 2 1 0
+tabrepo-multiclass,satimage,NeuralNetFastAI,643,6,0,592 48 3 0 0 0
+tabrepo-multiclass,satimage,NeuralNetTorch,643,6,0,590 46 7 0 0 0
+tabrepo-multiclass,satimage,RandomForest,643,6,0,591 43 9 0 0 0
+tabrepo-multiclass,satimage,XGBoost,643,6,0,596 39 8 0 0 0
+tabrepo-multiclass,segment,CatBoost,231,7,0,228 2 1 0 0 0 0
+tabrepo-multiclass,segment,ExtraTrees,231,7,0,227 2 1 1 0 0 0
+tabrepo-multiclass,segment,LightGBM,231,7,0,226 3 1 1 0 0 0
+tabrepo-multiclass,segment,LinearModel,231,7,0,226 4 1 0 0 0 0
+tabrepo-multiclass,segment,NeuralNetFastAI,231,7,0,227 3 1 0 0 0 0
+tabrepo-multiclass,segment,NeuralNetTorch,231,7,0,229 1 1 0 0 0 0
+tabrepo-multiclass,segment,RandomForest,231,7,0,226 3 2 0 0 0 0
+tabrepo-multiclass,segment,XGBoost,231,7,0,224 5 1 1 0 0 0
+tabrepo-multiclass,semeion,CatBoost,160,10,0,150 6 1 2 1 0 0 0 0 0
+tabrepo-multiclass,semeion,ExtraTrees,160,10,0,141 9 2 3 2 1 2 0 0 0
+tabrepo-multiclass,semeion,LightGBM,160,10,0,145 6 5 3 1 0 0 0 0 0
+tabrepo-multiclass,semeion,LinearModel,160,10,0,146 8 4 0 1 0 1 0 0 0
+tabrepo-multiclass,semeion,NeuralNetFastAI,160,10,0,147 10 1 1 1 0 0 0 0 0
+tabrepo-multiclass,semeion,NeuralNetTorch,160,10,0,147 9 2 1 1 0 0 0 0 0
+tabrepo-multiclass,semeion,RandomForest,160,10,0,141 9 4 2 2 1 1 0 0 0
+tabrepo-multiclass,semeion,XGBoost,160,10,0,144 6 6 2 2 0 0 0 0 0
+tabrepo-multiclass,soybean,CatBoost,69,19,0,66 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,soybean,ExtraTrees,69,19,0,65 4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,soybean,LightGBM,69,19,0,66 2 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,soybean,LinearModel,69,19,0,64 4 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,soybean,NeuralNetFastAI,69,19,0,65 4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,soybean,NeuralNetTorch,69,19,0,64 5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,soybean,RandomForest,69,19,0,64 5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,soybean,XGBoost,69,19,0,65 4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,splice,CatBoost,319,3,0,305 13 1
+tabrepo-multiclass,splice,ExtraTrees,319,3,0,298 20 1
+tabrepo-multiclass,splice,LightGBM,319,3,0,306 12 1
+tabrepo-multiclass,splice,LinearModel,319,3,0,301 13 5
+tabrepo-multiclass,splice,NeuralNetFastAI,319,3,0,306 12 1
+tabrepo-multiclass,splice,NeuralNetTorch,319,3,0,306 11 2
+tabrepo-multiclass,splice,RandomForest,319,3,0,298 20 1
+tabrepo-multiclass,splice,XGBoost,319,3,0,308 11 0
+tabrepo-multiclass,steel-plates-fault,CatBoost,195,7,0,161 28 2 2 1 1 0
+tabrepo-multiclass,steel-plates-fault,ExtraTrees,195,7,0,160 29 5 0 1 0 0
+tabrepo-multiclass,steel-plates-fault,LightGBM,195,7,0,160 28 4 1 0 2 0
+tabrepo-multiclass,steel-plates-fault,LinearModel,195,7,0,146 33 10 4 1 1 0
+tabrepo-multiclass,steel-plates-fault,NeuralNetFastAI,195,7,0,151 29 10 3 0 2 0
+tabrepo-multiclass,steel-plates-fault,NeuralNetTorch,195,7,0,143 34 14 2 1 1 0
+tabrepo-multiclass,steel-plates-fault,RandomForest,195,7,1,160 30 2 3 0 0 0
+tabrepo-multiclass,steel-plates-fault,XGBoost,195,7,0,161 27 3 2 0 1 1
+tabrepo-multiclass,synthetic_control,CatBoost,60,6,0,60 0 0 0 0 0
+tabrepo-multiclass,synthetic_control,ExtraTrees,60,6,0,60 0 0 0 0 0
+tabrepo-multiclass,synthetic_control,LightGBM,60,6,0,60 0 0 0 0 0
+tabrepo-multiclass,synthetic_control,LinearModel,60,6,0,60 0 0 0 0 0
+tabrepo-multiclass,synthetic_control,NeuralNetFastAI,60,6,0,60 0 0 0 0 0
+tabrepo-multiclass,synthetic_control,NeuralNetTorch,60,6,0,60 0 0 0 0 0
+tabrepo-multiclass,synthetic_control,RandomForest,60,6,0,60 0 0 0 0 0
+tabrepo-multiclass,synthetic_control,XGBoost,60,6,0,59 1 0 0 0 0
+tabrepo-multiclass,texture,CatBoost,550,11,0,546 4 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,texture,ExtraTrees,550,11,0,543 6 1 0 0 0 0 0 0 0 0
+tabrepo-multiclass,texture,LightGBM,550,11,0,548 2 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,texture,LinearModel,550,11,0,547 3 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,texture,NeuralNetFastAI,550,11,0,548 2 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,texture,NeuralNetTorch,550,11,0,549 1 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,texture,RandomForest,550,11,0,540 8 2 0 0 0 0 0 0 0 0
+tabrepo-multiclass,texture,XGBoost,550,11,0,545 5 0 0 0 0 0 0 0 0 0
+tabrepo-multiclass,vehicle,CatBoost,85,4,0,66 16 3 0
+tabrepo-multiclass,vehicle,ExtraTrees,85,4,0,67 13 5 0
+tabrepo-multiclass,vehicle,LightGBM,85,4,0,71 11 2 1
+tabrepo-multiclass,vehicle,LinearModel,85,4,0,71 12 2 0
+tabrepo-multiclass,vehicle,NeuralNetFastAI,85,4,0,76 7 2 0
+tabrepo-multiclass,vehicle,NeuralNetTorch,85,4,0,73 10 2 0
+tabrepo-multiclass,vehicle,RandomForest,85,4,1,65 15 5 0
+tabrepo-multiclass,vehicle,XGBoost,85,4,0,69 12 3 1
+tabrepo-multiclass,volcanoes-a2,CatBoost,163,5,0,147 8 6 2 0
+tabrepo-multiclass,volcanoes-a2,ExtraTrees,163,5,0,148 5 6 3 1
+tabrepo-multiclass,volcanoes-a2,LightGBM,163,5,0,149 6 4 4 0
+tabrepo-multiclass,volcanoes-a2,LinearModel,163,5,0,151 5 1 5 1
+tabrepo-multiclass,volcanoes-a2,NeuralNetFastAI,163,5,0,149 9 2 3 0
+tabrepo-multiclass,volcanoes-a2,NeuralNetTorch,163,5,0,150 5 5 2 1
+tabrepo-multiclass,volcanoes-a2,RandomForest,163,5,0,150 4 5 3 1
+tabrepo-multiclass,volcanoes-a2,XGBoost,163,5,0,151 3 5 2 2
+tabrepo-multiclass,volcanoes-a3,CatBoost,153,5,0,139 6 3 4 1
+tabrepo-multiclass,volcanoes-a3,ExtraTrees,153,5,0,138 7 3 4 1
+tabrepo-multiclass,volcanoes-a3,LightGBM,153,5,0,137 6 7 2 1
+tabrepo-multiclass,volcanoes-a3,LinearModel,153,5,0,136 5 5 3 4
+tabrepo-multiclass,volcanoes-a3,NeuralNetFastAI,153,5,0,137 4 5 4 3
+tabrepo-multiclass,volcanoes-a3,NeuralNetTorch,153,5,0,138 5 5 3 2
+tabrepo-multiclass,volcanoes-a3,RandomForest,153,5,0,137 8 2 4 2
+tabrepo-multiclass,volcanoes-a3,XGBoost,153,5,0,136 9 3 4 1
+tabrepo-multiclass,volcanoes-a4,CatBoost,152,5,0,138 6 1 4 3
+tabrepo-multiclass,volcanoes-a4,ExtraTrees,152,5,0,138 6 2 4 2
+tabrepo-multiclass,volcanoes-a4,LightGBM,152,5,0,139 4 5 2 2
+tabrepo-multiclass,volcanoes-a4,LinearModel,152,5,0,137 8 3 1 3
+tabrepo-multiclass,volcanoes-a4,NeuralNetFastAI,152,5,0,137 6 3 4 2
+tabrepo-multiclass,volcanoes-a4,NeuralNetTorch,152,5,0,139 6 1 3 3
+tabrepo-multiclass,volcanoes-a4,RandomForest,152,5,0,137 4 6 3 2
+tabrepo-multiclass,volcanoes-a4,XGBoost,152,5,0,139 2 7 2 2
+tabrepo-multiclass,volcanoes-b1,CatBoost,1018,5,0,986 15 6 10 1
+tabrepo-multiclass,volcanoes-b1,ExtraTrees,1018,5,0,981 17 10 8 2
+tabrepo-multiclass,volcanoes-b1,LightGBM,1018,5,0,983 16 6 10 3
+tabrepo-multiclass,volcanoes-b1,LinearModel,1018,5,0,986 16 4 10 2
+tabrepo-multiclass,volcanoes-b1,NeuralNetFastAI,1018,5,0,986 16 4 11 1
+tabrepo-multiclass,volcanoes-b1,NeuralNetTorch,1018,5,0,985 18 2 12 1
+tabrepo-multiclass,volcanoes-b1,RandomForest,1018,5,0,986 13 6 11 2
+tabrepo-multiclass,volcanoes-b1,XGBoost,1018,5,0,986 13 11 8 0
+tabrepo-multiclass,volcanoes-b2,CatBoost,1067,5,0,1033 15 14 2 3
+tabrepo-multiclass,volcanoes-b2,ExtraTrees,1067,5,0,1029 20 13 2 3
+tabrepo-multiclass,volcanoes-b2,LightGBM,1067,5,0,1032 18 10 4 3
+tabrepo-multiclass,volcanoes-b2,LinearModel,1067,5,0,1035 16 10 2 4
+tabrepo-multiclass,volcanoes-b2,NeuralNetFastAI,1067,5,0,1035 17 9 2 4
+tabrepo-multiclass,volcanoes-b2,NeuralNetTorch,1067,5,0,1035 15 11 2 4
+tabrepo-multiclass,volcanoes-b2,RandomForest,1067,5,0,1029 20 12 3 3
+tabrepo-multiclass,volcanoes-b2,XGBoost,1067,5,0,1035 14 13 1 4
+tabrepo-multiclass,volcanoes-b5,CatBoost,999,5,0,966 16 10 7 0
+tabrepo-multiclass,volcanoes-b5,ExtraTrees,999,5,0,960 20 15 2 2
+tabrepo-multiclass,volcanoes-b5,LightGBM,999,5,0,961 20 12 5 1
+tabrepo-multiclass,volcanoes-b5,LinearModel,999,5,0,964 18 8 9 0
+tabrepo-multiclass,volcanoes-b5,NeuralNetFastAI,999,5,0,964 18 11 6 0
+tabrepo-multiclass,volcanoes-b5,NeuralNetTorch,999,5,0,963 20 6 10 0
+tabrepo-multiclass,volcanoes-b5,RandomForest,999,5,0,966 14 12 5 2
+tabrepo-multiclass,volcanoes-b5,XGBoost,999,5,0,967 14 13 4 1
+tabrepo-multiclass,volcanoes-b6,CatBoost,1013,5,0,976 20 7 8 2
+tabrepo-multiclass,volcanoes-b6,ExtraTrees,1013,5,0,975 19 11 6 2
+tabrepo-multiclass,volcanoes-b6,LightGBM,1013,5,0,978 16 7 10 2
+tabrepo-multiclass,volcanoes-b6,LinearModel,1013,5,0,977 19 7 8 2
+tabrepo-multiclass,volcanoes-b6,NeuralNetFastAI,1013,5,0,977 19 6 9 2
+tabrepo-multiclass,volcanoes-b6,NeuralNetTorch,1013,5,0,977 20 7 6 3
+tabrepo-multiclass,volcanoes-b6,RandomForest,1013,5,0,975 18 8 10 2
+tabrepo-multiclass,volcanoes-b6,XGBoost,1013,5,0,977 15 7 12 2
+tabrepo-multiclass,volcanoes-d1,CatBoost,876,5,0,827 23 13 10 3
+tabrepo-multiclass,volcanoes-d1,ExtraTrees,876,5,0,827 26 9 9 5
+tabrepo-multiclass,volcanoes-d1,LightGBM,876,5,0,827 22 11 11 5
+tabrepo-multiclass,volcanoes-d1,LinearModel,876,5,0,826 24 11 10 5
+tabrepo-multiclass,volcanoes-d1,NeuralNetFastAI,876,5,0,827 24 11 9 5
+tabrepo-multiclass,volcanoes-d1,NeuralNetTorch,876,5,0,827 24 11 9 5
+tabrepo-multiclass,volcanoes-d1,RandomForest,876,5,0,827 25 10 8 6
+tabrepo-multiclass,volcanoes-d1,XGBoost,876,5,0,827 23 11 10 5
+tabrepo-multiclass,volcanoes-d4,CatBoost,866,5,0,817 20 15 8 6
+tabrepo-multiclass,volcanoes-d4,ExtraTrees,866,5,0,817 20 15 8 6
+tabrepo-multiclass,volcanoes-d4,LightGBM,866,5,0,817 22 15 6 6
+tabrepo-multiclass,volcanoes-d4,LinearModel,866,5,0,817 24 13 8 4
+tabrepo-multiclass,volcanoes-d4,NeuralNetFastAI,866,5,0,817 21 15 10 3
+tabrepo-multiclass,volcanoes-d4,NeuralNetTorch,866,5,0,817 22 14 8 5
+tabrepo-multiclass,volcanoes-d4,RandomForest,866,5,0,817 21 14 8 6
+tabrepo-multiclass,volcanoes-d4,XGBoost,866,5,0,817 20 13 11 5
+tabrepo-multiclass,volcanoes-e1,CatBoost,119,5,0,108 5 4 2 0
+tabrepo-multiclass,volcanoes-e1,ExtraTrees,119,5,0,108 4 2 5 0
+tabrepo-multiclass,volcanoes-e1,LightGBM,119,5,0,108 3 5 3 0
+tabrepo-multiclass,volcanoes-e1,LinearModel,119,5,0,107 6 2 3 1
+tabrepo-multiclass,volcanoes-e1,NeuralNetFastAI,119,5,0,108 5 2 3 1
+tabrepo-multiclass,volcanoes-e1,NeuralNetTorch,119,5,0,108 5 2 3 1
+tabrepo-multiclass,volcanoes-e1,RandomForest,119,5,0,108 4 2 4 1
+tabrepo-multiclass,volcanoes-e1,XGBoost,119,5,0,108 4 4 3 0
+tabrepo-multiclass,volkert,CatBoost,5831,10,0,4117 927 426 210 95 34 11 9 1 1
+tabrepo-multiclass,volkert,ExtraTrees,5831,10,77,3928 1012 452 241 103 59 20 9 6 1
+tabrepo-multiclass,volkert,LightGBM,5831,10,0,4243 879 376 189 91 30 15 7 1 0
+tabrepo-multiclass,volkert,LinearModel,5831,10,0,3442 1073 570 337 185 134 53 25 6 6
+tabrepo-multiclass,volkert,NeuralNetFastAI,5831,10,0,4320 834 395 150 81 30 10 10 1 0
+tabrepo-multiclass,volkert,NeuralNetTorch,5831,10,0,4192 874 433 180 90 37 16 6 3 0
+tabrepo-multiclass,volkert,RandomForest,5831,10,0,3958 984 450 237 114 47 25 9 3 4
+tabrepo-multiclass,volkert,XGBoost,5831,10,0,4162 893 407 212 100 37 12 6 2 0
+tabrepo-multiclass,wall-robot-navigation,CatBoost,546,4,0,544 2 0 0
+tabrepo-multiclass,wall-robot-navigation,ExtraTrees,546,4,0,538 6 2 0
+tabrepo-multiclass,wall-robot-navigation,LightGBM,546,4,0,543 3 0 0
+tabrepo-multiclass,wall-robot-navigation,LinearModel,546,4,0,388 114 43 1
+tabrepo-multiclass,wall-robot-navigation,NeuralNetFastAI,546,4,0,528 18 0 0
+tabrepo-multiclass,wall-robot-navigation,NeuralNetTorch,546,4,0,528 16 2 0
+tabrepo-multiclass,wall-robot-navigation,RandomForest,546,4,0,542 4 0 0
+tabrepo-multiclass,wall-robot-navigation,XGBoost,546,4,0,542 4 0 0
+tabrepo-multiclass,waveform-5000,CatBoost,500,3,0,424 76 0
+tabrepo-multiclass,waveform-5000,ExtraTrees,500,3,0,418 82 0
+tabrepo-multiclass,waveform-5000,LightGBM,500,3,0,426 74 0
+tabrepo-multiclass,waveform-5000,LinearModel,500,3,0,433 67 0
+tabrepo-multiclass,waveform-5000,NeuralNetFastAI,500,3,0,430 70 0
+tabrepo-multiclass,waveform-5000,NeuralNetTorch,500,3,0,431 69 0
+tabrepo-multiclass,waveform-5000,RandomForest,500,3,0,418 82 0
+tabrepo-multiclass,waveform-5000,XGBoost,500,3,0,430 70 0
+tabrepo-multiclass,wine-quality-red,CatBoost,160,6,0,113 31 12 4 0 0
+tabrepo-multiclass,wine-quality-red,ExtraTrees,160,6,2,115 29 14 2 0 0
+tabrepo-multiclass,wine-quality-red,LightGBM,160,6,0,111 32 10 5 2 0
+tabrepo-multiclass,wine-quality-red,LinearModel,160,6,0,86 55 14 4 0 1
+tabrepo-multiclass,wine-quality-red,NeuralNetFastAI,160,6,0,95 46 15 4 0 0
+tabrepo-multiclass,wine-quality-red,NeuralNetTorch,160,6,0,104 41 10 4 1 0
+tabrepo-multiclass,wine-quality-red,RandomForest,160,6,0,114 32 8 6 0 0
+tabrepo-multiclass,wine-quality-red,XGBoost,160,6,0,113 30 10 5 2 0
+tabrepo-multiclass,wine-quality-white,CatBoost,490,7,0,354 92 27 11 4 2 0
+tabrepo-multiclass,wine-quality-white,ExtraTrees,490,7,3,348 97 29 9 6 1 0
+tabrepo-multiclass,wine-quality-white,LightGBM,490,7,0,349 102 23 10 4 2 0
+tabrepo-multiclass,wine-quality-white,LinearModel,490,7,0,275 149 42 11 10 2 1
+tabrepo-multiclass,wine-quality-white,NeuralNetFastAI,490,7,0,297 137 38 12 5 1 0
+tabrepo-multiclass,wine-quality-white,NeuralNetTorch,490,7,0,299 137 37 11 4 2 0
+tabrepo-multiclass,wine-quality-white,RandomForest,490,7,2,346 99 26 11 7 1 0
+tabrepo-multiclass,wine-quality-white,XGBoost,490,7,0,343 104 28 9 4 2 0
+imagenet-multiclass,imagenet,densenet161,25000,1000,0,19262 2470 856 485 291 206 173 116 95 96 69 68 54 39 41 36 35 32 16 21 31 22 15 17 19 14 16 14 15 13 11 6 10 15 8 4 10 10 2 9 6 6 4 1 6 2 2 3 8 3 5 7 6 2 5 6 3 4 7 3 3 5 5 2 7 1 2 2 2 1 2 3 3 3 6 2 1 3 2 3 2 0 0 3 2 0 0 2 0 2 2 0 2 1 2 2 3 0 1 1 1 1 2 0 2 1 0 0 0 3 0 0 0 0 1 0 1 1 0 2 2 0 2 1 1 3 1 0 4 0 1 0 0 1 0 3 0 0 0 0 0 0 0 0 1 1 0 1 1 0 1 1 4 1 0 2 0 2 1 1 1 1 1 1 0 0 1 2 0 1 0 1 1 1 0 0 0 0 0 1 0 0 0 0 2 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 1 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 2 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+imagenet-multiclass,imagenet,resnet152,25000,1000,0,19051 2516 907 484 301 213 177 127 97 80 69 56 53 60 35 37 30 30 31 28 26 25 22 15 14 14 9 17 8 13 13 12 15 14 4 16 8 7 7 8 8 8 6 6 10 6 4 6 6 8 6 7 5 5 5 9 5 6 3 4 6 0 5 3 4 6 4 2 1 4 3 2 2 0 4 2 3 2 2 6 4 1 4 4 2 2 3 2 1 1 2 0 0 0 0 0 2 4 1 2 4 2 3 1 2 0 0 1 2 4 2 2 0 1 2 1 1 0 0 1 1 0 0 0 1 0 1 5 2 2 1 0 1 1 1 3 3 0 2 1 0 1 1 0 3 0 0 1 2 0 1 0 0 0 1 1 1 0 1 0 0 0 2 0 0 0 0 2 0 1 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 1 0 0 1 0 0 0 0 1 0 2 1 0 1 0 1 3 0 0 1 0 0 1 0 0 0 1 1 1 0 1 1 0 0 1 1 0 1 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 1 0 0 0 1 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+imagenet-multiclass,imagenet,beit,40000,1000,0,34120 3250 968 455 269 146 106 76 73 58 39 49 23 32 23 17 16 19 12 15 7 13 12 7 8 10 9 4 6 6 7 5 5 1 3 4 3 4 1 1 3 3 1 1 0 2 4 2 1 1 3 0 4 2 1 2 0 1 0 2 3 1 0 1 1 2 1 2 1 1 0 3 0 2 0 0 1 0 0 1 0 3 1 0 0 1 1 1 2 0 0 0 0 2 0 0 0 0 1 1 1 0 0 0 1 0 0 0 0 0 1 2 0 0 1 0 0 0 0 1 0 0 0 1 0 0 0 0 1 0 0 1 0 1 1 0 1 0 1 0 1 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 1 0 0 1 0 0 1 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+imagenet-multiclass,imagenet,convnext,40000,1000,0,34469 3137 897 440 216 151 111 76 54 42 29 31 33 22 19 11 16 11 12 8 8 8 7 4 3 3 14 6 11 4 1 5 4 3 8 5 4 2 3 3 2 1 4 1 4 4 3 1 3 1 0 0 1 0 2 0 0 1 1 0 0 1 2 2 3 0 2 0 1 1 1 0 1 1 1 1 0 0 1 0 0 0 1 1 0 0 0 0 1 0 0 0 1 1 2 0 0 0 0 0 0 0 0 1 0 0 1 0 0 1 0 0 0 1 2 1 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 2 0 2 0 1 2 0 0 0 0 0 0 0 0 0 1 1 0 1 0 0 0 0 0 1 0 2 0 0 1 1 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+imagenet-multiclass,imagenet,eva,40000,1000,0,34337 3188 868 426 232 153 106 95 72 46 34 30 39 25 29 18 12 20 17 7 4 8 2 1 12 10 6 5 7 4 4 8 4 5 1 2 2 3 3 3 2 0 4 7 1 4 0 4 4 2 3 0 2 0 0 2 3 1 1 3 5 2 1 0 3 1 2 2 4 1 0 1 1 1 1 0 0 1 0 1 2 2 1 1 1 2 2 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 1 1 0 0 0 1 1 0 0 0 0 2 0 1 1 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 1 1 0 1 1 0 0 0 0 0 1 1 0 1 0 1 0 1 0 1 0 0 1 1 0 0 1 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 1 1 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 1 0 0 0 0 0 0 0 1 0 1 1 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 1 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+imagenet-multiclass,imagenet,resnet50,40000,1000,0,30462 3940 1475 762 502 348 282 223 183 151 106 106 86 93 68 61 52 58 44 34 35 34 33 28 21 27 24 24 27 23 20 18 25 16 17 19 10 11 12 8 18 8 12 8 12 11 5 11 8 8 7 8 10 6 13 10 6 7 4 6 7 6 10 6 5 3 4 2 3 8 7 6 4 3 5 3 3 2 3 1 7 3 2 3 3 6 7 3 2 3 1 2 4 4 6 3 2 0 4 2 3 3 1 4 3 4 1 1 1 3 0 3 1 6 3 1 3 5 1 1 1 1 3 1 1 1 3 2 2 2 2 1 1 1 0 0 1 1 3 2 1 1 0 2 2 1 0 1 2 0 0 0 0 1 1 2 1 0 1 1 2 0 0 0 1 0 0 1 1 1 1 1 1 0 0 0 1 0 2 0 2 1 3 0 1 0 0 1 0 0 1 1 0 1 0 2 0 0 1 1 0 1 0 1 0 1 0 1 0 1 0 1 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 1 2 0 2 2 1 0 0 2 0 0 0 0 0 0 0 0 0 0 0 1 0 1 1 1 0 0 0 0 1 1 0 0 1 0 1 0 1 0 1 0 0 0 0 1 0 1 0 0 1 0 0 0 0 0 0 0 0 1 0 2 0 0 0 0 0 0 0 1 0 1 0 0 2 0 0 0 0 2 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 0 0 0 0 0 0 1 0 1 1 1 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 1 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+imagenet-multiclass,imagenet,swin,40000,1000,0,33571 3344 970 476 316 192 145 100 85 64 54 57 52 36 23 31 22 24 20 19 14 21 20 10 15 12 5 6 8 8 7 4 4 2 7 2 4 3 4 3 6 1 6 2 4 3 3 5 4 3 3 3 2 1 1 3 1 5 0 3 0 0 1 3 2 1 0 1 0 2 0 1 2 3 1 4 0 0 0 1 1 4 0 0 2 5 2 2 2 0 1 0 2 1 3 1 3 0 0 0 0 1 0 0 1 0 0 0 3 1 2 1 0 1 0 0 0 1 1 1 0 0 0 3 1 1 0 2 1 2 1 0 1 1 0 0 1 0 1 1 0 0 1 0 0 0 1 1 1 1 1 1 1 0 1 1 1 1 0 1 1 0 0 0 1 0 0 0 0 0 0 1 0 3 0 1 0 0 1 1 0 1 0 0 0 1 0 0 2 0 0 0 2 0 1 1 0 1 0 0 1 1 0 0 0 0 0 0 0 1 1 1 1 0 1 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 1 1 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 1 0 1 0 0 1 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0
+imagenet-multiclass,imagenet,vit,40000,1000,0,32738 3565 1196 607 336 231 171 130 101 78 50 66 52 47 37 31 23 24 17 26 18 23 26 18 15 21 11 17 9 11 7 6 6 8 10 6 4 5 5 8 6 9 4 6 0 3 5 9 5 2 4 5 6 3 1 4 2 1 3 4 3 2 4 5 4 2 1 5 2 2 3 1 0 5 1 2 1 2 3 0 1 1 1 1 0 0 0 4 0 3 1 2 1 1 0 1 1 0 1 0 1 0 0 2 1 4 1 3 0 3 1 1 2 2 0 0 0 1 0 0 0 2 0 0 0 1 0 0 0 1 1 0 0 0 0 0 0 2 2 1 1 0 0 0 0 0 0 2 0 0 0 0 0 1 0 0 0 1 1 1 2 2 0 1 1 1 0 0 0 1 1 0 0 1 0 0 0 0 1 0 0 2 0 0 3 0 0 0 1 0 0 1 0 1 0 3 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 1 0 1 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cv-binary,c10,densenet40,10000,2,0,9885 115
+cv-binary,c10,lenet5,10000,2,0,9455 545
+cv-binary,c10,resnet_wide32,10000,2,0,9924 76
+cv-binary,c10,resnet110,10000,2,0,9902 98
+cv-binary,c10,resnet110_SD,10000,2,0,9905 95
+cv-binary,breast,beit,156,2,0,125 31
+cv-binary,breast,convnext,156,2,0,137 19
+cv-binary,breast,resnet50,156,2,0,136 20
+cv-binary,breast,vit,156,2,0,127 29
+cv-binary,pneumonia,beit,624,2,0,528 96
+cv-binary,pneumonia,convnext,624,2,0,563 61
+cv-binary,pneumonia,resnet50,624,2,0,562 62
+cv-binary,pneumonia,vit,624,2,0,521 103
+tabarena-binary,APSFailure,TabPFN-v2.6,25334,2,0,25193 141
+tabarena-binary,Amazon_employee_access,TabPFN-v2.6,10923,2,0,10361 562
+tabarena-binary,Bank_Customer_Churn,TabPFN-v2.6,3334,2,1,2893 441
+tabarena-binary,Bioresponse,TabPFN-v2.6,1251,2,0,1005 246
+tabarena-binary,Diabetes130US,TabPFN-v2.6,23840,2,0,21745 2095
+tabarena-binary,E-CommereShippingData,TabPFN-v2.6,3667,2,1,2523 1144
+tabarena-binary,Fitness_Club,TabPFN-v2.6,500,2,0,389 111
+tabarena-binary,GiveMeSomeCredit,TabPFN-v2.6,50000,2,2,46895 3105
+tabarena-binary,HR_Analytics_Job_Change_of_Data_Scientists,TabPFN-v2.6,6386,2,3,5152 1234
+tabarena-binary,Is-this-a-good-customer,TabPFN-v2.6,575,2,0,509 66
+tabarena-binary,Marketing_Campaign,TabPFN-v2.6,747,2,0,678 69
+tabarena-binary,NATICUSdroid,TabPFN-v2.6,2497,2,0,2355 142
+tabarena-binary,bank-marketing,TabPFN-v2.6,15071,2,0,13470 1601
+tabarena-binary,blood-transfusion-service-center,TabPFN-v2.6,250,2,0,195 55
+tabarena-binary,churn,TabPFN-v2.6,1667,2,0,1608 59
+tabarena-binary,coil2000_insurance_policies,TabPFN-v2.6,3274,2,0,3078 196
+tabarena-binary,credit-g,TabPFN-v2.6,334,2,0,249 85
+tabarena-binary,credit_card_clients_default,TabPFN-v2.6,10000,2,2,8236 1764
+tabarena-binary,customer_satisfaction_in_airline,TabPFN-v2.6,43294,2,1,41694 1600
+tabarena-binary,diabetes,TabPFN-v2.6,256,2,0,195 61
+tabarena-binary,hazelnut-spread-contaminant-detection,TabPFN-v2.6,800,2,0,769 31
+tabarena-binary,heloc,TabPFN-v2.6,3487,2,0,2554 933
+tabarena-binary,in_vehicle_coupon_recommendation,TabPFN-v2.6,4228,2,1,3338 890
+tabarena-binary,jm1,TabPFN-v2.6,3629,2,0,2983 646
+tabarena-binary,kddcup09_appetency,TabPFN-v2.6,16667,2,0,16370 297
+tabarena-binary,online_shoppers_intention,TabPFN-v2.6,4110,2,0,3712 398
+tabarena-binary,polish_companies_bankruptcy,TabPFN-v2.6,1970,2,0,1939 31
+tabarena-binary,qsar-biodeg,TabPFN-v2.6,352,2,0,307 45
+tabarena-binary,seismic-bumps,TabPFN-v2.6,862,2,0,805 57
+tabarena-binary,taiwanese_bankruptcy_prediction,TabPFN-v2.6,2273,2,0,2208 65
+tabarena-binary,APSFailure,TabICLv2,25334,2,0,25200 134
+tabarena-binary,Amazon_employee_access,TabICLv2,10923,2,0,10364 559
+tabarena-binary,Bank_Customer_Churn,TabICLv2,3334,2,0,2893 441
+tabarena-binary,Bioresponse,TabICLv2,1251,2,0,998 253
+tabarena-binary,Diabetes130US,TabICLv2,23840,2,0,21742 2098
+tabarena-binary,E-CommereShippingData,TabICLv2,3667,2,0,2521 1146
+tabarena-binary,Fitness_Club,TabICLv2,500,2,0,388 112
+tabarena-binary,GiveMeSomeCredit,TabICLv2,50000,2,0,46874 3126
+tabarena-binary,HR_Analytics_Job_Change_of_Data_Scientists,TabICLv2,6386,2,3,5146 1240
+tabarena-binary,Is-this-a-good-customer,TabICLv2,575,2,0,506 69
+tabarena-binary,Marketing_Campaign,TabICLv2,747,2,0,669 78
+tabarena-binary,NATICUSdroid,TabICLv2,2497,2,0,2362 135
+tabarena-binary,bank-marketing,TabICLv2,15071,2,0,13474 1597
+tabarena-binary,blood-transfusion-service-center,TabICLv2,250,2,0,198 52
+tabarena-binary,churn,TabICLv2,1667,2,0,1619 48
+tabarena-binary,coil2000_insurance_policies,TabICLv2,3274,2,0,3080 194
+tabarena-binary,credit-g,TabICLv2,334,2,0,256 78
+tabarena-binary,credit_card_clients_default,TabICLv2,10000,2,0,8227 1773
+tabarena-binary,customer_satisfaction_in_airline,TabICLv2,43294,2,1,41658 1636
+tabarena-binary,diabetes,TabICLv2,256,2,0,191 65
+tabarena-binary,hazelnut-spread-contaminant-detection,TabICLv2,800,2,0,771 29
+tabarena-binary,heloc,TabICLv2,3487,2,3,2547 940
+tabarena-binary,in_vehicle_coupon_recommendation,TabICLv2,4228,2,1,3297 931
+tabarena-binary,jm1,TabICLv2,3629,2,0,2975 654
+tabarena-binary,kddcup09_appetency,TabICLv2,16667,2,0,16370 297
+tabarena-binary,online_shoppers_intention,TabICLv2,4110,2,1,3702 408
+tabarena-binary,polish_companies_bankruptcy,TabICLv2,1970,2,0,1932 38
+tabarena-binary,qsar-biodeg,TabICLv2,352,2,0,314 38
+tabarena-binary,seismic-bumps,TabICLv2,862,2,0,805 57
+tabarena-binary,taiwanese_bankruptcy_prediction,TabICLv2,2273,2,0,2206 67
+tabarena-binary,APSFailure,RealTabPFN-v2.5,25334,2,0,25194 140
+tabarena-binary,Amazon_employee_access,RealTabPFN-v2.5,10923,2,0,10355 568
+tabarena-binary,Bank_Customer_Churn,RealTabPFN-v2.5,3334,2,1,2898 436
+tabarena-binary,Bioresponse,RealTabPFN-v2.5,1251,2,0,1019 232
+tabarena-binary,Diabetes130US,RealTabPFN-v2.5,23840,2,0,21739 2101
+tabarena-binary,E-CommereShippingData,RealTabPFN-v2.5,3667,2,0,2514 1153
+tabarena-binary,Fitness_Club,RealTabPFN-v2.5,500,2,0,388 112
+tabarena-binary,GiveMeSomeCredit,RealTabPFN-v2.5,50000,2,3,46933 3067
+tabarena-binary,HR_Analytics_Job_Change_of_Data_Scientists,RealTabPFN-v2.5,6386,2,0,5140 1246
+tabarena-binary,Is-this-a-good-customer,RealTabPFN-v2.5,575,2,0,505 70
+tabarena-binary,Marketing_Campaign,RealTabPFN-v2.5,747,2,0,674 73
+tabarena-binary,NATICUSdroid,RealTabPFN-v2.5,2497,2,1,2350 147
+tabarena-binary,bank-marketing,RealTabPFN-v2.5,15071,2,0,12826 2245
+tabarena-binary,blood-transfusion-service-center,RealTabPFN-v2.5,250,2,0,200 50
+tabarena-binary,churn,RealTabPFN-v2.5,1667,2,0,1614 53
+tabarena-binary,coil2000_insurance_policies,RealTabPFN-v2.5,3274,2,0,3080 194
+tabarena-binary,credit-g,RealTabPFN-v2.5,334,2,0,251 83
+tabarena-binary,credit_card_clients_default,RealTabPFN-v2.5,10000,2,0,8229 1771
+tabarena-binary,customer_satisfaction_in_airline,RealTabPFN-v2.5,43294,2,0,41672 1622
+tabarena-binary,diabetes,RealTabPFN-v2.5,256,2,0,189 67
+tabarena-binary,hazelnut-spread-contaminant-detection,RealTabPFN-v2.5,800,2,0,766 34
+tabarena-binary,heloc,RealTabPFN-v2.5,3487,2,0,2548 939
+tabarena-binary,in_vehicle_coupon_recommendation,RealTabPFN-v2.5,4228,2,0,3236 992
+tabarena-binary,jm1,RealTabPFN-v2.5,3629,2,0,2968 661
+tabarena-binary,kddcup09_appetency,RealTabPFN-v2.5,16667,2,0,16370 297
+tabarena-binary,online_shoppers_intention,RealTabPFN-v2.5,4110,2,0,3710 400
+tabarena-binary,polish_companies_bankruptcy,RealTabPFN-v2.5,1970,2,0,1674 296
+tabarena-binary,qsar-biodeg,RealTabPFN-v2.5,352,2,0,311 41
+tabarena-binary,seismic-bumps,RealTabPFN-v2.5,862,2,0,805 57
+tabarena-binary,taiwanese_bankruptcy_prediction,RealTabPFN-v2.5,2273,2,0,2207 66
+tabarena-binary,APSFailure,TabICL_GPU,25334,2,0,25195 139
+tabarena-binary,Amazon_employee_access,TabICL_GPU,10923,2,0,10355 568
+tabarena-binary,Bank_Customer_Churn,TabICL_GPU,3334,2,0,2883 451
+tabarena-binary,Diabetes130US,TabICL_GPU,23840,2,0,21742 2098
+tabarena-binary,E-CommereShippingData,TabICL_GPU,3667,2,0,2513 1154
+tabarena-binary,Fitness_Club,TabICL_GPU,500,2,0,390 110
+tabarena-binary,GiveMeSomeCredit,TabICL_GPU,50000,2,0,46869 3131
+tabarena-binary,HR_Analytics_Job_Change_of_Data_Scientists,TabICL_GPU,6386,2,0,5130 1256
+tabarena-binary,Is-this-a-good-customer,TabICL_GPU,575,2,0,510 65
+tabarena-binary,Marketing_Campaign,TabICL_GPU,747,2,0,676 71
+tabarena-binary,NATICUSdroid,TabICL_GPU,2497,2,0,2364 133
+tabarena-binary,bank-marketing,TabICL_GPU,15071,2,0,13472 1599
+tabarena-binary,blood-transfusion-service-center,TabICL_GPU,250,2,0,197 53
+tabarena-binary,churn,TabICL_GPU,1667,2,0,1601 66
+tabarena-binary,coil2000_insurance_policies,TabICL_GPU,3274,2,0,3079 195
+tabarena-binary,credit-g,TabICL_GPU,334,2,0,255 79
+tabarena-binary,credit_card_clients_default,TabICL_GPU,10000,2,0,8216 1784
+tabarena-binary,customer_satisfaction_in_airline,TabICL_GPU,43294,2,0,41550 1744
+tabarena-binary,diabetes,TabICL_GPU,256,2,0,195 61
+tabarena-binary,hazelnut-spread-contaminant-detection,TabICL_GPU,800,2,0,767 33
+tabarena-binary,heloc,TabICL_GPU,3487,2,0,2549 938
+tabarena-binary,in_vehicle_coupon_recommendation,TabICL_GPU,4228,2,0,3290 938
+tabarena-binary,jm1,TabICL_GPU,3629,2,0,2991 638
+tabarena-binary,kddcup09_appetency,TabICL_GPU,16667,2,0,16370 297
+tabarena-binary,online_shoppers_intention,TabICL_GPU,4110,2,0,3700 410
+tabarena-binary,polish_companies_bankruptcy,TabICL_GPU,1970,2,0,1912 58
+tabarena-binary,qsar-biodeg,TabICL_GPU,352,2,0,313 39
+tabarena-binary,seismic-bumps,TabICL_GPU,862,2,0,805 57
+tabarena-binary,taiwanese_bankruptcy_prediction,TabICL_GPU,2273,2,0,2210 63
+tabarena-binary,Amazon_employee_access,LimiX_GPU,10923,2,0,10345 578
+tabarena-binary,Bank_Customer_Churn,LimiX_GPU,3334,2,0,2893 441
+tabarena-binary,Bioresponse,LimiX_GPU,1251,2,0,998 253
+tabarena-binary,E-CommereShippingData,LimiX_GPU,3667,2,0,2527 1140
+tabarena-binary,Fitness_Club,LimiX_GPU,500,2,0,386 114
+tabarena-binary,HR_Analytics_Job_Change_of_Data_Scientists,LimiX_GPU,6386,2,0,5116 1270
+tabarena-binary,Is-this-a-good-customer,LimiX_GPU,575,2,0,509 66
+tabarena-binary,Marketing_Campaign,LimiX_GPU,747,2,0,678 69
+tabarena-binary,NATICUSdroid,LimiX_GPU,2497,2,0,2356 141
+tabarena-binary,bank-marketing,LimiX_GPU,15071,2,0,13478 1593
+tabarena-binary,blood-transfusion-service-center,LimiX_GPU,250,2,0,199 51
+tabarena-binary,churn,LimiX_GPU,1667,2,0,1601 66
+tabarena-binary,coil2000_insurance_policies,LimiX_GPU,3274,2,0,3079 195
+tabarena-binary,credit-g,LimiX_GPU,334,2,0,267 67
+tabarena-binary,credit_card_clients_default,LimiX_GPU,10000,2,0,8216 1784
+tabarena-binary,diabetes,LimiX_GPU,256,2,0,193 63
+tabarena-binary,hazelnut-spread-contaminant-detection,LimiX_GPU,800,2,0,764 36
+tabarena-binary,heloc,LimiX_GPU,3487,2,0,2559 928
+tabarena-binary,in_vehicle_coupon_recommendation,LimiX_GPU,4228,2,0,3153 1075
+tabarena-binary,jm1,LimiX_GPU,3629,2,0,2951 678
+tabarena-binary,online_shoppers_intention,LimiX_GPU,4110,2,0,3694 416
+tabarena-binary,polish_companies_bankruptcy,LimiX_GPU,1970,2,0,1886 84
+tabarena-binary,qsar-biodeg,LimiX_GPU,352,2,0,314 38
+tabarena-binary,seismic-bumps,LimiX_GPU,862,2,0,805 57
+tabarena-binary,taiwanese_bankruptcy_prediction,LimiX_GPU,2273,2,0,2209 64
+tabarena-binary,APSFailure,TabM_GPU,25334,2,0,25183 151
+tabarena-binary,Amazon_employee_access,TabM_GPU,10923,2,0,10291 632
+tabarena-binary,Bank_Customer_Churn,TabM_GPU,3334,2,0,2889 445
+tabarena-binary,Bioresponse,TabM_GPU,1251,2,0,995 256
+tabarena-binary,Diabetes130US,TabM_GPU,23840,2,0,21742 2098
+tabarena-binary,E-CommereShippingData,TabM_GPU,3667,2,0,2508 1159
+tabarena-binary,Fitness_Club,TabM_GPU,500,2,0,387 113
+tabarena-binary,GiveMeSomeCredit,TabM_GPU,50000,2,0,46936 3064
+tabarena-binary,HR_Analytics_Job_Change_of_Data_Scientists,TabM_GPU,6386,2,0,5123 1263
+tabarena-binary,Is-this-a-good-customer,TabM_GPU,575,2,0,506 69
+tabarena-binary,Marketing_Campaign,TabM_GPU,747,2,0,669 78
+tabarena-binary,NATICUSdroid,TabM_GPU,2497,2,0,2350 147
+tabarena-binary,bank-marketing,TabM_GPU,15071,2,0,13476 1595
+tabarena-binary,blood-transfusion-service-center,TabM_GPU,250,2,0,198 52
+tabarena-binary,churn,TabM_GPU,1667,2,0,1606 61
+tabarena-binary,coil2000_insurance_policies,TabM_GPU,3274,2,0,3079 195
+tabarena-binary,credit-g,TabM_GPU,334,2,0,254 80
+tabarena-binary,credit_card_clients_default,TabM_GPU,10000,2,0,8234 1766
+tabarena-binary,customer_satisfaction_in_airline,TabM_GPU,43294,2,0,41670 1624
+tabarena-binary,diabetes,TabM_GPU,256,2,0,193 63
+tabarena-binary,hazelnut-spread-contaminant-detection,TabM_GPU,800,2,0,740 60
+tabarena-binary,heloc,TabM_GPU,3487,2,0,2545 942
+tabarena-binary,in_vehicle_coupon_recommendation,TabM_GPU,4228,2,0,3322 906
+tabarena-binary,jm1,TabM_GPU,3629,2,0,2956 673
+tabarena-binary,kddcup09_appetency,TabM_GPU,16667,2,0,16370 297
+tabarena-binary,online_shoppers_intention,TabM_GPU,4110,2,0,3706 404
+tabarena-binary,polish_companies_bankruptcy,TabM_GPU,1970,2,0,1920 50
+tabarena-binary,qsar-biodeg,TabM_GPU,352,2,0,310 42
+tabarena-binary,seismic-bumps,TabM_GPU,862,2,0,804 58
+tabarena-binary,taiwanese_bankruptcy_prediction,TabM_GPU,2273,2,0,2208 65
+tabarena-binary,APSFailure,RealMLP_GPU,25334,2,0,25149 185
+tabarena-binary,Amazon_employee_access,RealMLP_GPU,10923,2,0,10380 543
+tabarena-binary,Bank_Customer_Churn,RealMLP_GPU,3334,2,0,2888 446
+tabarena-binary,Bioresponse,RealMLP_GPU,1251,2,0,1004 247
+tabarena-binary,Diabetes130US,RealMLP_GPU,23840,2,0,21740 2100
+tabarena-binary,E-CommereShippingData,RealMLP_GPU,3667,2,0,2520 1147
+tabarena-binary,Fitness_Club,RealMLP_GPU,500,2,0,387 113
+tabarena-binary,GiveMeSomeCredit,RealMLP_GPU,50000,2,0,46911 3089
+tabarena-binary,HR_Analytics_Job_Change_of_Data_Scientists,RealMLP_GPU,6386,2,0,5102 1284
+tabarena-binary,Is-this-a-good-customer,RealMLP_GPU,575,2,0,506 69
+tabarena-binary,Marketing_Campaign,RealMLP_GPU,747,2,0,664 83
+tabarena-binary,NATICUSdroid,RealMLP_GPU,2497,2,0,2351 146
+tabarena-binary,bank-marketing,RealMLP_GPU,15071,2,0,13477 1594
+tabarena-binary,blood-transfusion-service-center,RealMLP_GPU,250,2,0,197 53
+tabarena-binary,churn,RealMLP_GPU,1667,2,0,1599 68
+tabarena-binary,coil2000_insurance_policies,RealMLP_GPU,3274,2,0,3079 195
+tabarena-binary,credit-g,RealMLP_GPU,334,2,0,260 74
+tabarena-binary,credit_card_clients_default,RealMLP_GPU,10000,2,0,8230 1770
+tabarena-binary,customer_satisfaction_in_airline,RealMLP_GPU,43294,2,0,41648 1646
+tabarena-binary,diabetes,RealMLP_GPU,256,2,0,198 58
+tabarena-binary,hazelnut-spread-contaminant-detection,RealMLP_GPU,800,2,0,758 42
+tabarena-binary,heloc,RealMLP_GPU,3487,2,0,2562 925
+tabarena-binary,in_vehicle_coupon_recommendation,RealMLP_GPU,4228,2,0,3315 913
+tabarena-binary,jm1,RealMLP_GPU,3629,2,0,2962 667
+tabarena-binary,kddcup09_appetency,RealMLP_GPU,16667,2,0,16370 297
+tabarena-binary,online_shoppers_intention,RealMLP_GPU,4110,2,0,3704 406
+tabarena-binary,polish_companies_bankruptcy,RealMLP_GPU,1970,2,0,1916 54
+tabarena-binary,qsar-biodeg,RealMLP_GPU,352,2,0,310 42
+tabarena-binary,seismic-bumps,RealMLP_GPU,862,2,0,805 57
+tabarena-binary,taiwanese_bankruptcy_prediction,RealMLP_GPU,2273,2,0,2201 72
+tabarena-binary,APSFailure,BetaTabPFN_GPU,25334,2,0,25180 154
+tabarena-binary,Amazon_employee_access,BetaTabPFN_GPU,10923,2,0,10318 605
+tabarena-binary,Bank_Customer_Churn,BetaTabPFN_GPU,3334,2,0,2896 438
+tabarena-binary,Bioresponse,BetaTabPFN_GPU,1251,2,0,972 279
+tabarena-binary,Diabetes130US,BetaTabPFN_GPU,23840,2,0,21742 2098
+tabarena-binary,E-CommereShippingData,BetaTabPFN_GPU,3667,2,0,2513 1154
+tabarena-binary,Fitness_Club,BetaTabPFN_GPU,500,2,0,388 112
+tabarena-binary,GiveMeSomeCredit,BetaTabPFN_GPU,50000,2,0,46899 3101
+tabarena-binary,HR_Analytics_Job_Change_of_Data_Scientists,BetaTabPFN_GPU,6386,2,0,5105 1281
+tabarena-binary,Is-this-a-good-customer,BetaTabPFN_GPU,575,2,0,509 66
+tabarena-binary,Marketing_Campaign,BetaTabPFN_GPU,747,2,0,673 74
+tabarena-binary,NATICUSdroid,BetaTabPFN_GPU,2497,2,0,2353 144
+tabarena-binary,bank-marketing,BetaTabPFN_GPU,15071,2,0,13462 1609
+tabarena-binary,blood-transfusion-service-center,BetaTabPFN_GPU,250,2,0,197 53
+tabarena-binary,churn,BetaTabPFN_GPU,1667,2,0,1605 62
+tabarena-binary,coil2000_insurance_policies,BetaTabPFN_GPU,3274,2,0,3079 195
+tabarena-binary,credit-g,BetaTabPFN_GPU,334,2,0,251 83
+tabarena-binary,credit_card_clients_default,BetaTabPFN_GPU,10000,2,0,8223 1777
+tabarena-binary,customer_satisfaction_in_airline,BetaTabPFN_GPU,43294,2,0,41123 2171
+tabarena-binary,diabetes,BetaTabPFN_GPU,256,2,0,195 61
+tabarena-binary,hazelnut-spread-contaminant-detection,BetaTabPFN_GPU,800,2,0,734 66
+tabarena-binary,heloc,BetaTabPFN_GPU,3487,2,0,2540 947
+tabarena-binary,in_vehicle_coupon_recommendation,BetaTabPFN_GPU,4228,2,0,3245 983
+tabarena-binary,jm1,BetaTabPFN_GPU,3629,2,0,2955 674
+tabarena-binary,kddcup09_appetency,BetaTabPFN_GPU,16667,2,0,16370 297
+tabarena-binary,online_shoppers_intention,BetaTabPFN_GPU,4110,2,0,3702 408
+tabarena-binary,polish_companies_bankruptcy,BetaTabPFN_GPU,1970,2,0,1921 49
+tabarena-binary,qsar-biodeg,BetaTabPFN_GPU,352,2,0,306 46
+tabarena-binary,seismic-bumps,BetaTabPFN_GPU,862,2,0,805 57
+tabarena-binary,taiwanese_bankruptcy_prediction,BetaTabPFN_GPU,2273,2,0,2211 62
+tabarena-binary,APSFailure,ModernNCA_GPU,25334,2,0,25184 150
+tabarena-binary,Amazon_employee_access,ModernNCA_GPU,10923,2,0,10371 552
+tabarena-binary,Bank_Customer_Churn,ModernNCA_GPU,3334,2,0,2894 440
+tabarena-binary,Bioresponse,ModernNCA_GPU,1251,2,0,998 253
+tabarena-binary,Diabetes130US,ModernNCA_GPU,23840,2,0,21742 2098
+tabarena-binary,E-CommereShippingData,ModernNCA_GPU,3667,2,0,2516 1151
+tabarena-binary,Fitness_Club,ModernNCA_GPU,500,2,0,380 120
+tabarena-binary,GiveMeSomeCredit,ModernNCA_GPU,50000,2,0,46937 3063
+tabarena-binary,HR_Analytics_Job_Change_of_Data_Scientists,ModernNCA_GPU,6386,2,0,5130 1256
+tabarena-binary,Is-this-a-good-customer,ModernNCA_GPU,575,2,0,508 67
+tabarena-binary,Marketing_Campaign,ModernNCA_GPU,747,2,0,674 73
+tabarena-binary,NATICUSdroid,ModernNCA_GPU,2497,2,0,2348 149
+tabarena-binary,bank-marketing,ModernNCA_GPU,15071,2,0,13470 1601
+tabarena-binary,blood-transfusion-service-center,ModernNCA_GPU,250,2,0,192 58
+tabarena-binary,churn,ModernNCA_GPU,1667,2,0,1602 65
+tabarena-binary,coil2000_insurance_policies,ModernNCA_GPU,3274,2,0,3079 195
+tabarena-binary,credit-g,ModernNCA_GPU,334,2,0,251 83
+tabarena-binary,credit_card_clients_default,ModernNCA_GPU,10000,2,0,8236 1764
+tabarena-binary,customer_satisfaction_in_airline,ModernNCA_GPU,43294,2,0,41611 1683
+tabarena-binary,diabetes,ModernNCA_GPU,256,2,0,189 67
+tabarena-binary,hazelnut-spread-contaminant-detection,ModernNCA_GPU,800,2,0,754 46
+tabarena-binary,heloc,ModernNCA_GPU,3487,2,0,2561 926
+tabarena-binary,in_vehicle_coupon_recommendation,ModernNCA_GPU,4228,2,0,3284 944
+tabarena-binary,jm1,ModernNCA_GPU,3629,2,0,2954 675
+tabarena-binary,kddcup09_appetency,ModernNCA_GPU,16667,2,0,16370 297
+tabarena-binary,online_shoppers_intention,ModernNCA_GPU,4110,2,0,3698 412
+tabarena-binary,polish_companies_bankruptcy,ModernNCA_GPU,1970,2,0,1923 47
+tabarena-binary,qsar-biodeg,ModernNCA_GPU,352,2,0,303 49
+tabarena-binary,seismic-bumps,ModernNCA_GPU,862,2,0,805 57
+tabarena-binary,taiwanese_bankruptcy_prediction,ModernNCA_GPU,2273,2,0,2210 63
+tabarena-binary,Bank_Customer_Churn,Mitra_GPU,3334,2,0,2896 438
+tabarena-binary,E-CommereShippingData,Mitra_GPU,3667,2,3,2507 1160
+tabarena-binary,Fitness_Club,Mitra_GPU,500,2,0,391 109
+tabarena-binary,Is-this-a-good-customer,Mitra_GPU,575,2,0,505 70
+tabarena-binary,Marketing_Campaign,Mitra_GPU,747,2,0,672 75
+tabarena-binary,NATICUSdroid,Mitra_GPU,2497,2,0,2349 148
+tabarena-binary,blood-transfusion-service-center,Mitra_GPU,250,2,0,200 50
+tabarena-binary,churn,Mitra_GPU,1667,2,0,1628 39
+tabarena-binary,coil2000_insurance_policies,Mitra_GPU,3274,2,0,3079 195
+tabarena-binary,credit-g,Mitra_GPU,334,2,0,253 81
+tabarena-binary,diabetes,Mitra_GPU,256,2,0,196 60
+tabarena-binary,hazelnut-spread-contaminant-detection,Mitra_GPU,800,2,0,755 45
+tabarena-binary,heloc,Mitra_GPU,3487,2,1,2565 922
+tabarena-binary,in_vehicle_coupon_recommendation,Mitra_GPU,4228,2,0,3257 971
+tabarena-binary,jm1,Mitra_GPU,3629,2,0,2970 659
+tabarena-binary,online_shoppers_intention,Mitra_GPU,4110,2,0,3697 413
+tabarena-binary,polish_companies_bankruptcy,Mitra_GPU,1970,2,0,1920 50
+tabarena-binary,qsar-biodeg,Mitra_GPU,352,2,0,309 43
+tabarena-binary,seismic-bumps,Mitra_GPU,862,2,0,805 57
+tabarena-binary,taiwanese_bankruptcy_prediction,Mitra_GPU,2273,2,0,2207 66
+tabarena-binary,APSFailure,TabDPT_GPU,25334,2,1,25134 200
+tabarena-binary,Amazon_employee_access,TabDPT_GPU,10923,2,1,10361 562
+tabarena-binary,Bank_Customer_Churn,TabDPT_GPU,3334,2,0,2890 444
+tabarena-binary,Bioresponse,TabDPT_GPU,1251,2,2,1002 249
+tabarena-binary,Diabetes130US,TabDPT_GPU,23840,2,0,21743 2097
+tabarena-binary,E-CommereShippingData,TabDPT_GPU,3667,2,4,2494 1173
+tabarena-binary,Fitness_Club,TabDPT_GPU,500,2,0,389 111
+tabarena-binary,GiveMeSomeCredit,TabDPT_GPU,50000,2,3,46871 3129
+tabarena-binary,HR_Analytics_Job_Change_of_Data_Scientists,TabDPT_GPU,6386,2,5,5097 1289
+tabarena-binary,Is-this-a-good-customer,TabDPT_GPU,575,2,0,510 65
+tabarena-binary,Marketing_Campaign,TabDPT_GPU,747,2,0,675 72
+tabarena-binary,NATICUSdroid,TabDPT_GPU,2497,2,0,2365 132
+tabarena-binary,bank-marketing,TabDPT_GPU,15071,2,1,13470 1601
+tabarena-binary,blood-transfusion-service-center,TabDPT_GPU,250,2,0,199 51
+tabarena-binary,churn,TabDPT_GPU,1667,2,0,1601 66
+tabarena-binary,coil2000_insurance_policies,TabDPT_GPU,3274,2,0,3080 194
+tabarena-binary,credit-g,TabDPT_GPU,334,2,0,243 91
+tabarena-binary,credit_card_clients_default,TabDPT_GPU,10000,2,2,8207 1793
+tabarena-binary,customer_satisfaction_in_airline,TabDPT_GPU,43294,2,3,41617 1677
+tabarena-binary,diabetes,TabDPT_GPU,256,2,0,193 63
+tabarena-binary,hazelnut-spread-contaminant-detection,TabDPT_GPU,800,2,1,766 34
+tabarena-binary,heloc,TabDPT_GPU,3487,2,0,2550 937
+tabarena-binary,in_vehicle_coupon_recommendation,TabDPT_GPU,4228,2,0,3183 1045
+tabarena-binary,jm1,TabDPT_GPU,3629,2,0,2989 640
+tabarena-binary,kddcup09_appetency,TabDPT_GPU,16667,2,0,16370 297
+tabarena-binary,online_shoppers_intention,TabDPT_GPU,4110,2,1,3698 412
+tabarena-binary,polish_companies_bankruptcy,TabDPT_GPU,1970,2,0,1930 40
+tabarena-binary,qsar-biodeg,TabDPT_GPU,352,2,0,311 41
+tabarena-binary,seismic-bumps,TabDPT_GPU,862,2,0,805 57
+tabarena-binary,taiwanese_bankruptcy_prediction,TabDPT_GPU,2273,2,0,2210 63
+tabrepo-binary,2dplanes,CatBoost,4077,2,0,3774 303
+tabrepo-binary,2dplanes,ExtraTrees,4077,2,0,3774 303
+tabrepo-binary,2dplanes,LightGBM,4077,2,0,3791 286
+tabrepo-binary,2dplanes,LinearModel,4077,2,0,3426 651
+tabrepo-binary,2dplanes,NeuralNetFastAI,4077,2,0,3805 272
+tabrepo-binary,2dplanes,NeuralNetTorch,4077,2,0,3798 279
+tabrepo-binary,2dplanes,RandomForest,4077,2,0,3780 297
+tabrepo-binary,2dplanes,XGBoost,4077,2,0,3782 295
+tabrepo-binary,APSFailure,CatBoost,7600,2,0,7564 36
+tabrepo-binary,APSFailure,ExtraTrees,7600,2,0,7555 45
+tabrepo-binary,APSFailure,LightGBM,7600,2,0,7563 37
+tabrepo-binary,APSFailure,LinearModel,7600,2,0,7546 54
+tabrepo-binary,APSFailure,NeuralNetFastAI,7600,2,0,7550 50
+tabrepo-binary,APSFailure,NeuralNetTorch,7600,2,0,7548 52
+tabrepo-binary,APSFailure,RandomForest,7600,2,0,7563 37
+tabrepo-binary,APSFailure,XGBoost,7600,2,0,7564 36
+tabrepo-binary,Amazon_employee_access,CatBoost,3277,2,0,3128 149
+tabrepo-binary,Amazon_employee_access,ExtraTrees,3277,2,0,3103 174
+tabrepo-binary,Amazon_employee_access,LightGBM,3277,2,0,3113 164
+tabrepo-binary,Amazon_employee_access,LinearModel,3277,2,0,3098 179
+tabrepo-binary,Amazon_employee_access,NeuralNetFastAI,3277,2,0,3107 170
+tabrepo-binary,Amazon_employee_access,NeuralNetTorch,3277,2,0,3102 175
+tabrepo-binary,Amazon_employee_access,RandomForest,3277,2,0,3106 171
+tabrepo-binary,Amazon_employee_access,XGBoost,3277,2,0,3119 158
+tabrepo-binary,Australian,CatBoost,69,2,0,60 9
+tabrepo-binary,Australian,ExtraTrees,69,2,0,59 10
+tabrepo-binary,Australian,LightGBM,69,2,0,60 9
+tabrepo-binary,Australian,LinearModel,69,2,0,63 6
+tabrepo-binary,Australian,NeuralNetFastAI,69,2,0,62 7
+tabrepo-binary,Australian,NeuralNetTorch,69,2,0,61 8
+tabrepo-binary,Australian,RandomForest,69,2,0,59 10
+tabrepo-binary,Australian,XGBoost,69,2,0,61 8
+tabrepo-binary,Bioresponse,CatBoost,376,2,0,307 69
+tabrepo-binary,Bioresponse,ExtraTrees,376,2,3,299 77
+tabrepo-binary,Bioresponse,LightGBM,376,2,0,309 67
+tabrepo-binary,Bioresponse,LinearModel,376,2,0,281 95
+tabrepo-binary,Bioresponse,NeuralNetFastAI,376,2,0,293 83
+tabrepo-binary,Bioresponse,NeuralNetTorch,376,2,0,299 77
+tabrepo-binary,Bioresponse,RandomForest,376,2,0,305 71
+tabrepo-binary,Bioresponse,XGBoost,376,2,0,307 69
+tabrepo-binary,Click_prediction_small,CatBoost,3995,2,0,3341 654
+tabrepo-binary,Click_prediction_small,ExtraTrees,3995,2,0,3333 662
+tabrepo-binary,Click_prediction_small,LightGBM,3995,2,0,3343 652
+tabrepo-binary,Click_prediction_small,LinearModel,3995,2,0,3342 653
+tabrepo-binary,Click_prediction_small,NeuralNetFastAI,3995,2,0,3346 649
+tabrepo-binary,Click_prediction_small,NeuralNetTorch,3995,2,0,3334 661
+tabrepo-binary,Click_prediction_small,RandomForest,3995,2,0,3333 662
+tabrepo-binary,Click_prediction_small,XGBoost,3995,2,0,3335 660
+tabrepo-binary,GAMETES_Epistasis_2-Way_1000atts_0_4H_EDM-1_EDM-1_1,CatBoost,160,2,0,118 42
+tabrepo-binary,GAMETES_Epistasis_2-Way_1000atts_0_4H_EDM-1_EDM-1_1,ExtraTrees,160,2,0,70 90
+tabrepo-binary,GAMETES_Epistasis_2-Way_1000atts_0_4H_EDM-1_EDM-1_1,LightGBM,160,2,0,63 97
+tabrepo-binary,GAMETES_Epistasis_2-Way_1000atts_0_4H_EDM-1_EDM-1_1,LinearModel,160,2,0,77 83
+tabrepo-binary,GAMETES_Epistasis_2-Way_1000atts_0_4H_EDM-1_EDM-1_1,NeuralNetFastAI,160,2,0,94 66
+tabrepo-binary,GAMETES_Epistasis_2-Way_1000atts_0_4H_EDM-1_EDM-1_1,NeuralNetTorch,160,2,0,75 85
+tabrepo-binary,GAMETES_Epistasis_2-Way_1000atts_0_4H_EDM-1_EDM-1_1,RandomForest,160,2,0,71 89
+tabrepo-binary,GAMETES_Epistasis_2-Way_1000atts_0_4H_EDM-1_EDM-1_1,XGBoost,160,2,0,79 81
+tabrepo-binary,GAMETES_Epistasis_2-Way_20atts_0_1H_EDM-1_1,CatBoost,160,2,0,112 48
+tabrepo-binary,GAMETES_Epistasis_2-Way_20atts_0_1H_EDM-1_1,ExtraTrees,160,2,0,96 64
+tabrepo-binary,GAMETES_Epistasis_2-Way_20atts_0_1H_EDM-1_1,LightGBM,160,2,0,107 53
+tabrepo-binary,GAMETES_Epistasis_2-Way_20atts_0_1H_EDM-1_1,LinearModel,160,2,0,80 80
+tabrepo-binary,GAMETES_Epistasis_2-Way_20atts_0_1H_EDM-1_1,NeuralNetFastAI,160,2,0,112 48
+tabrepo-binary,GAMETES_Epistasis_2-Way_20atts_0_1H_EDM-1_1,NeuralNetTorch,160,2,0,112 48
+tabrepo-binary,GAMETES_Epistasis_2-Way_20atts_0_1H_EDM-1_1,RandomForest,160,2,0,98 62
+tabrepo-binary,GAMETES_Epistasis_2-Way_20atts_0_1H_EDM-1_1,XGBoost,160,2,0,106 54
+tabrepo-binary,GAMETES_Epistasis_2-Way_20atts_0_4H_EDM-1_1,CatBoost,160,2,0,121 39
+tabrepo-binary,GAMETES_Epistasis_2-Way_20atts_0_4H_EDM-1_1,ExtraTrees,160,2,0,112 48
+tabrepo-binary,GAMETES_Epistasis_2-Way_20atts_0_4H_EDM-1_1,LightGBM,160,2,0,117 43
+tabrepo-binary,GAMETES_Epistasis_2-Way_20atts_0_4H_EDM-1_1,LinearModel,160,2,0,81 79
+tabrepo-binary,GAMETES_Epistasis_2-Way_20atts_0_4H_EDM-1_1,NeuralNetFastAI,160,2,0,127 33
+tabrepo-binary,GAMETES_Epistasis_2-Way_20atts_0_4H_EDM-1_1,NeuralNetTorch,160,2,0,126 34
+tabrepo-binary,GAMETES_Epistasis_2-Way_20atts_0_4H_EDM-1_1,RandomForest,160,2,0,112 48
+tabrepo-binary,GAMETES_Epistasis_2-Way_20atts_0_4H_EDM-1_1,XGBoost,160,2,0,117 43
+tabrepo-binary,GAMETES_Epistasis_3-Way_20atts_0_2H_EDM-1_1,CatBoost,160,2,0,103 57
+tabrepo-binary,GAMETES_Epistasis_3-Way_20atts_0_2H_EDM-1_1,ExtraTrees,160,2,0,89 71
+tabrepo-binary,GAMETES_Epistasis_3-Way_20atts_0_2H_EDM-1_1,LightGBM,160,2,0,92 68
+tabrepo-binary,GAMETES_Epistasis_3-Way_20atts_0_2H_EDM-1_1,LinearModel,160,2,0,82 78
+tabrepo-binary,GAMETES_Epistasis_3-Way_20atts_0_2H_EDM-1_1,NeuralNetFastAI,160,2,0,105 55
+tabrepo-binary,GAMETES_Epistasis_3-Way_20atts_0_2H_EDM-1_1,NeuralNetTorch,160,2,0,101 59
+tabrepo-binary,GAMETES_Epistasis_3-Way_20atts_0_2H_EDM-1_1,RandomForest,160,2,0,87 73
+tabrepo-binary,GAMETES_Epistasis_3-Way_20atts_0_2H_EDM-1_1,XGBoost,160,2,0,91 69
+tabrepo-binary,GAMETES_Heterogeneity_20atts_1600_Het_0_4_0_2_50_EDM-2_001,CatBoost,160,2,0,104 56
+tabrepo-binary,GAMETES_Heterogeneity_20atts_1600_Het_0_4_0_2_50_EDM-2_001,ExtraTrees,160,2,0,99 61
+tabrepo-binary,GAMETES_Heterogeneity_20atts_1600_Het_0_4_0_2_50_EDM-2_001,LightGBM,160,2,0,99 61
+tabrepo-binary,GAMETES_Heterogeneity_20atts_1600_Het_0_4_0_2_50_EDM-2_001,LinearModel,160,2,0,73 87
+tabrepo-binary,GAMETES_Heterogeneity_20atts_1600_Het_0_4_0_2_50_EDM-2_001,NeuralNetFastAI,160,2,0,98 62
+tabrepo-binary,GAMETES_Heterogeneity_20atts_1600_Het_0_4_0_2_50_EDM-2_001,NeuralNetTorch,160,2,0,101 59
+tabrepo-binary,GAMETES_Heterogeneity_20atts_1600_Het_0_4_0_2_50_EDM-2_001,RandomForest,160,2,0,97 63
+tabrepo-binary,GAMETES_Heterogeneity_20atts_1600_Het_0_4_0_2_50_EDM-2_001,XGBoost,160,2,0,104 56
+tabrepo-binary,GAMETES_Heterogeneity_20atts_1600_Het_0_4_0_2_75_EDM-2_001,CatBoost,160,2,0,111 49
+tabrepo-binary,GAMETES_Heterogeneity_20atts_1600_Het_0_4_0_2_75_EDM-2_001,ExtraTrees,160,2,0,107 53
+tabrepo-binary,GAMETES_Heterogeneity_20atts_1600_Het_0_4_0_2_75_EDM-2_001,LightGBM,160,2,0,112 48
+tabrepo-binary,GAMETES_Heterogeneity_20atts_1600_Het_0_4_0_2_75_EDM-2_001,LinearModel,160,2,0,87 73
+tabrepo-binary,GAMETES_Heterogeneity_20atts_1600_Het_0_4_0_2_75_EDM-2_001,NeuralNetFastAI,160,2,0,112 48
+tabrepo-binary,GAMETES_Heterogeneity_20atts_1600_Het_0_4_0_2_75_EDM-2_001,NeuralNetTorch,160,2,0,118 42
+tabrepo-binary,GAMETES_Heterogeneity_20atts_1600_Het_0_4_0_2_75_EDM-2_001,RandomForest,160,2,0,112 48
+tabrepo-binary,GAMETES_Heterogeneity_20atts_1600_Het_0_4_0_2_75_EDM-2_001,XGBoost,160,2,0,111 49
+tabrepo-binary,Internet-Advertisements,CatBoost,328,2,0,320 8
+tabrepo-binary,Internet-Advertisements,ExtraTrees,328,2,0,321 7
+tabrepo-binary,Internet-Advertisements,LightGBM,328,2,0,318 10
+tabrepo-binary,Internet-Advertisements,LinearModel,328,2,0,315 13
+tabrepo-binary,Internet-Advertisements,NeuralNetFastAI,328,2,0,315 13
+tabrepo-binary,Internet-Advertisements,NeuralNetTorch,328,2,0,317 11
+tabrepo-binary,Internet-Advertisements,RandomForest,328,2,0,319 9
+tabrepo-binary,Internet-Advertisements,XGBoost,328,2,0,318 10
+tabrepo-binary,OVA_Colon,CatBoost,155,2,0,149 6
+tabrepo-binary,OVA_Colon,ExtraTrees,155,2,0,149 6
+tabrepo-binary,OVA_Colon,LightGBM,155,2,0,150 5
+tabrepo-binary,OVA_Colon,LinearModel,155,2,0,150 5
+tabrepo-binary,OVA_Colon,NeuralNetFastAI,155,2,0,149 6
+tabrepo-binary,OVA_Colon,NeuralNetTorch,155,2,0,150 5
+tabrepo-binary,OVA_Colon,RandomForest,155,2,0,147 8
+tabrepo-binary,OVA_Colon,XGBoost,155,2,0,149 6
+tabrepo-binary,OVA_Endometrium,CatBoost,155,2,0,149 6
+tabrepo-binary,OVA_Endometrium,ExtraTrees,155,2,0,149 6
+tabrepo-binary,OVA_Endometrium,LightGBM,155,2,0,149 6
+tabrepo-binary,OVA_Endometrium,LinearModel,155,2,0,150 5
+tabrepo-binary,OVA_Endometrium,NeuralNetFastAI,155,2,0,150 5
+tabrepo-binary,OVA_Endometrium,NeuralNetTorch,155,2,0,150 5
+tabrepo-binary,OVA_Endometrium,RandomForest,155,2,0,149 6
+tabrepo-binary,OVA_Endometrium,XGBoost,155,2,0,149 6
+tabrepo-binary,OVA_Kidney,CatBoost,155,2,0,154 1
+tabrepo-binary,OVA_Kidney,ExtraTrees,155,2,0,154 1
+tabrepo-binary,OVA_Kidney,LightGBM,155,2,0,154 1
+tabrepo-binary,OVA_Kidney,LinearModel,155,2,0,154 1
+tabrepo-binary,OVA_Kidney,NeuralNetFastAI,155,2,0,154 1
+tabrepo-binary,OVA_Kidney,NeuralNetTorch,155,2,0,154 1
+tabrepo-binary,OVA_Kidney,RandomForest,155,2,0,154 1
+tabrepo-binary,OVA_Kidney,XGBoost,155,2,0,154 1
+tabrepo-binary,OVA_Lung,CatBoost,155,2,0,153 2
+tabrepo-binary,OVA_Lung,ExtraTrees,155,2,0,153 2
+tabrepo-binary,OVA_Lung,LightGBM,155,2,0,153 2
+tabrepo-binary,OVA_Lung,LinearModel,155,2,0,153 2
+tabrepo-binary,OVA_Lung,NeuralNetFastAI,155,2,0,151 4
+tabrepo-binary,OVA_Lung,NeuralNetTorch,155,2,0,153 2
+tabrepo-binary,OVA_Lung,RandomForest,155,2,0,145 10
+tabrepo-binary,OVA_Lung,XGBoost,155,2,0,154 1
+tabrepo-binary,OVA_Ovary,CatBoost,155,2,0,143 12
+tabrepo-binary,OVA_Ovary,ExtraTrees,155,2,0,139 16
+tabrepo-binary,OVA_Ovary,LightGBM,155,2,0,143 12
+tabrepo-binary,OVA_Ovary,LinearModel,155,2,0,144 11
+tabrepo-binary,OVA_Ovary,NeuralNetFastAI,155,2,0,142 13
+tabrepo-binary,OVA_Ovary,NeuralNetTorch,155,2,0,144 11
+tabrepo-binary,OVA_Ovary,RandomForest,155,2,0,137 18
+tabrepo-binary,OVA_Ovary,XGBoost,155,2,0,144 11
+tabrepo-binary,OVA_Prostate,CatBoost,155,2,0,153 2
+tabrepo-binary,OVA_Prostate,ExtraTrees,155,2,0,153 2
+tabrepo-binary,OVA_Prostate,LightGBM,155,2,0,154 1
+tabrepo-binary,OVA_Prostate,LinearModel,155,2,0,154 1
+tabrepo-binary,OVA_Prostate,NeuralNetFastAI,155,2,0,154 1
+tabrepo-binary,OVA_Prostate,NeuralNetTorch,155,2,0,154 1
+tabrepo-binary,OVA_Prostate,RandomForest,155,2,0,153 2
+tabrepo-binary,OVA_Prostate,XGBoost,155,2,0,153 2
+tabrepo-binary,PhishingWebsites,CatBoost,1106,2,0,1065 41
+tabrepo-binary,PhishingWebsites,ExtraTrees,1106,2,0,1067 39
+tabrepo-binary,PhishingWebsites,LightGBM,1106,2,0,1071 35
+tabrepo-binary,PhishingWebsites,LinearModel,1106,2,0,1035 71
+tabrepo-binary,PhishingWebsites,NeuralNetFastAI,1106,2,0,1068 38
+tabrepo-binary,PhishingWebsites,NeuralNetTorch,1106,2,0,1067 39
+tabrepo-binary,PhishingWebsites,RandomForest,1106,2,0,1066 40
+tabrepo-binary,PhishingWebsites,XGBoost,1106,2,0,1068 38
+tabrepo-binary,Run_or_walk_information,CatBoost,8859,2,0,8808 51
+tabrepo-binary,Run_or_walk_information,ExtraTrees,8859,2,2,8796 63
+tabrepo-binary,Run_or_walk_information,LightGBM,8859,2,0,8809 50
+tabrepo-binary,Run_or_walk_information,LinearModel,8859,2,0,6409 2450
+tabrepo-binary,Run_or_walk_information,NeuralNetFastAI,8859,2,0,8785 74
+tabrepo-binary,Run_or_walk_information,NeuralNetTorch,8859,2,0,8803 56
+tabrepo-binary,Run_or_walk_information,RandomForest,8859,2,0,8790 69
+tabrepo-binary,Run_or_walk_information,XGBoost,8859,2,0,8800 59
+tabrepo-binary,Satellite,CatBoost,510,2,0,505 5
+tabrepo-binary,Satellite,ExtraTrees,510,2,0,505 5
+tabrepo-binary,Satellite,LightGBM,510,2,0,505 5
+tabrepo-binary,Satellite,LinearModel,510,2,0,506 4
+tabrepo-binary,Satellite,NeuralNetFastAI,510,2,0,506 4
+tabrepo-binary,Satellite,NeuralNetTorch,510,2,0,504 6
+tabrepo-binary,Satellite,RandomForest,510,2,0,504 6
+tabrepo-binary,Satellite,XGBoost,510,2,0,505 5
+tabrepo-binary,SpeedDating,CatBoost,838,2,0,739 99
+tabrepo-binary,SpeedDating,ExtraTrees,838,2,0,725 113
+tabrepo-binary,SpeedDating,LightGBM,838,2,0,745 93
+tabrepo-binary,SpeedDating,LinearModel,838,2,0,737 101
+tabrepo-binary,SpeedDating,NeuralNetFastAI,838,2,0,734 104
+tabrepo-binary,SpeedDating,NeuralNetTorch,838,2,0,732 106
+tabrepo-binary,SpeedDating,RandomForest,838,2,0,731 107
+tabrepo-binary,SpeedDating,XGBoost,838,2,0,742 96
+tabrepo-binary,Titanic,CatBoost,221,2,0,184 37
+tabrepo-binary,Titanic,ExtraTrees,221,2,0,184 37
+tabrepo-binary,Titanic,LightGBM,221,2,0,184 37
+tabrepo-binary,Titanic,LinearModel,221,2,0,184 37
+tabrepo-binary,Titanic,NeuralNetFastAI,221,2,0,184 37
+tabrepo-binary,Titanic,NeuralNetTorch,221,2,0,184 37
+tabrepo-binary,Titanic,RandomForest,221,2,0,184 37
+tabrepo-binary,Titanic,XGBoost,221,2,0,184 37
+tabrepo-binary,ada,CatBoost,415,2,0,368 47
+tabrepo-binary,ada,ExtraTrees,415,2,0,356 59
+tabrepo-binary,ada,LightGBM,415,2,0,366 49
+tabrepo-binary,ada,LinearModel,415,2,0,357 58
+tabrepo-binary,ada,NeuralNetFastAI,415,2,0,363 52
+tabrepo-binary,ada,NeuralNetTorch,415,2,0,362 53
+tabrepo-binary,ada,RandomForest,415,2,0,362 53
+tabrepo-binary,ada,XGBoost,415,2,0,366 49
+tabrepo-binary,adult,CatBoost,4885,2,0,4284 601
+tabrepo-binary,adult,ExtraTrees,4885,2,0,4218 667
+tabrepo-binary,adult,LightGBM,4885,2,0,4285 600
+tabrepo-binary,adult,LinearModel,4885,2,0,4171 714
+tabrepo-binary,adult,NeuralNetFastAI,4885,2,0,4227 658
+tabrepo-binary,adult,NeuralNetTorch,4885,2,0,4222 663
+tabrepo-binary,adult,RandomForest,4885,2,0,4208 677
+tabrepo-binary,adult,XGBoost,4885,2,0,4281 604
+tabrepo-binary,ailerons,CatBoost,1375,2,0,1223 152
+tabrepo-binary,ailerons,ExtraTrees,1375,2,0,1211 164
+tabrepo-binary,ailerons,LightGBM,1375,2,0,1227 148
+tabrepo-binary,ailerons,LinearModel,1375,2,0,1216 159
+tabrepo-binary,ailerons,NeuralNetFastAI,1375,2,0,1212 163
+tabrepo-binary,ailerons,NeuralNetTorch,1375,2,0,1212 163
+tabrepo-binary,ailerons,RandomForest,1375,2,0,1213 162
+tabrepo-binary,ailerons,XGBoost,1375,2,0,1220 155
+tabrepo-binary,arcene,CatBoost,10,2,0,7 3
+tabrepo-binary,arcene,ExtraTrees,10,2,0,9 1
+tabrepo-binary,arcene,LightGBM,10,2,0,7 3
+tabrepo-binary,arcene,LinearModel,10,2,0,7 3
+tabrepo-binary,arcene,NeuralNetFastAI,10,2,0,8 2
+tabrepo-binary,arcene,NeuralNetTorch,10,2,0,8 2
+tabrepo-binary,arcene,RandomForest,10,2,0,8 2
+tabrepo-binary,arcene,XGBoost,10,2,0,8 2
+tabrepo-binary,arsenic-female-bladder,CatBoost,56,2,0,49 7
+tabrepo-binary,arsenic-female-bladder,ExtraTrees,56,2,0,49 7
+tabrepo-binary,arsenic-female-bladder,LightGBM,56,2,0,49 7
+tabrepo-binary,arsenic-female-bladder,LinearModel,56,2,0,47 9
+tabrepo-binary,arsenic-female-bladder,NeuralNetFastAI,56,2,0,45 11
+tabrepo-binary,arsenic-female-bladder,NeuralNetTorch,56,2,0,49 7
+tabrepo-binary,arsenic-female-bladder,RandomForest,56,2,0,48 8
+tabrepo-binary,arsenic-female-bladder,XGBoost,56,2,0,48 8
+tabrepo-binary,autoUniv-au1-1000,CatBoost,100,2,0,78 22
+tabrepo-binary,autoUniv-au1-1000,ExtraTrees,100,2,0,77 23
+tabrepo-binary,autoUniv-au1-1000,LightGBM,100,2,0,78 22
+tabrepo-binary,autoUniv-au1-1000,LinearModel,100,2,0,74 26
+tabrepo-binary,autoUniv-au1-1000,NeuralNetFastAI,100,2,0,78 22
+tabrepo-binary,autoUniv-au1-1000,NeuralNetTorch,100,2,0,73 27
+tabrepo-binary,autoUniv-au1-1000,RandomForest,100,2,0,72 28
+tabrepo-binary,autoUniv-au1-1000,XGBoost,100,2,0,76 24
+tabrepo-binary,bank-marketing,CatBoost,4522,2,0,4117 405
+tabrepo-binary,bank-marketing,ExtraTrees,4522,2,0,4092 430
+tabrepo-binary,bank-marketing,LightGBM,4522,2,0,4128 394
+tabrepo-binary,bank-marketing,LinearModel,4522,2,0,4063 459
+tabrepo-binary,bank-marketing,NeuralNetFastAI,4522,2,0,4118 404
+tabrepo-binary,bank-marketing,NeuralNetTorch,4522,2,0,4119 403
+tabrepo-binary,bank-marketing,RandomForest,4522,2,0,4090 432
+tabrepo-binary,bank-marketing,XGBoost,4522,2,0,4107 415
+tabrepo-binary,bank32nh,CatBoost,820,2,0,651 169
+tabrepo-binary,bank32nh,ExtraTrees,820,2,0,648 172
+tabrepo-binary,bank32nh,LightGBM,820,2,0,654 166
+tabrepo-binary,bank32nh,LinearModel,820,2,0,650 170
+tabrepo-binary,bank32nh,NeuralNetFastAI,820,2,0,665 155
+tabrepo-binary,bank32nh,NeuralNetTorch,820,2,0,660 160
+tabrepo-binary,bank32nh,RandomForest,820,2,0,648 172
+tabrepo-binary,bank32nh,XGBoost,820,2,0,659 161
+tabrepo-binary,bank8FM,CatBoost,820,2,0,777 43
+tabrepo-binary,bank8FM,ExtraTrees,820,2,0,771 49
+tabrepo-binary,bank8FM,LightGBM,820,2,0,778 42
+tabrepo-binary,bank8FM,LinearModel,820,2,0,775 45
+tabrepo-binary,bank8FM,NeuralNetFastAI,820,2,0,778 42
+tabrepo-binary,bank8FM,NeuralNetTorch,820,2,0,775 45
+tabrepo-binary,bank8FM,RandomForest,820,2,0,774 46
+tabrepo-binary,bank8FM,XGBoost,820,2,0,777 43
+tabrepo-binary,blood-transfusion-service-center,CatBoost,75,2,0,56 19
+tabrepo-binary,blood-transfusion-service-center,ExtraTrees,75,2,0,58 17
+tabrepo-binary,blood-transfusion-service-center,LightGBM,75,2,0,55 20
+tabrepo-binary,blood-transfusion-service-center,LinearModel,75,2,0,56 19
+tabrepo-binary,blood-transfusion-service-center,NeuralNetFastAI,75,2,0,57 18
+tabrepo-binary,blood-transfusion-service-center,NeuralNetTorch,75,2,0,55 20
+tabrepo-binary,blood-transfusion-service-center,RandomForest,75,2,0,58 17
+tabrepo-binary,blood-transfusion-service-center,XGBoost,75,2,0,56 19
+tabrepo-binary,boston_corrected,CatBoost,51,2,0,45 6
+tabrepo-binary,boston_corrected,ExtraTrees,51,2,0,47 4
+tabrepo-binary,boston_corrected,LightGBM,51,2,0,47 4
+tabrepo-binary,boston_corrected,LinearModel,51,2,0,45 6
+tabrepo-binary,boston_corrected,NeuralNetFastAI,51,2,0,45 6
+tabrepo-binary,boston_corrected,NeuralNetTorch,51,2,0,46 5
+tabrepo-binary,boston_corrected,RandomForest,51,2,0,45 6
+tabrepo-binary,boston_corrected,XGBoost,51,2,0,45 6
+tabrepo-binary,churn,CatBoost,500,2,0,475 25
+tabrepo-binary,churn,ExtraTrees,500,2,1,477 23
+tabrepo-binary,churn,LightGBM,500,2,0,473 27
+tabrepo-binary,churn,LinearModel,500,2,0,423 77
+tabrepo-binary,churn,NeuralNetFastAI,500,2,0,479 21
+tabrepo-binary,churn,NeuralNetTorch,500,2,0,478 22
+tabrepo-binary,churn,RandomForest,500,2,0,470 30
+tabrepo-binary,churn,XGBoost,500,2,0,476 24
+tabrepo-binary,climate-model-simulation-crashes,CatBoost,54,2,0,52 2
+tabrepo-binary,climate-model-simulation-crashes,ExtraTrees,54,2,0,52 2
+tabrepo-binary,climate-model-simulation-crashes,LightGBM,54,2,0,52 2
+tabrepo-binary,climate-model-simulation-crashes,LinearModel,54,2,0,51 3
+tabrepo-binary,climate-model-simulation-crashes,NeuralNetFastAI,54,2,0,51 3
+tabrepo-binary,climate-model-simulation-crashes,NeuralNetTorch,54,2,0,49 5
+tabrepo-binary,climate-model-simulation-crashes,RandomForest,54,2,0,50 4
+tabrepo-binary,climate-model-simulation-crashes,XGBoost,54,2,0,51 3
+tabrepo-binary,colleges_usnews,CatBoost,131,2,0,93 38
+tabrepo-binary,colleges_usnews,ExtraTrees,131,2,0,92 39
+tabrepo-binary,colleges_usnews,LightGBM,131,2,0,92 39
+tabrepo-binary,colleges_usnews,LinearModel,131,2,0,88 43
+tabrepo-binary,colleges_usnews,NeuralNetFastAI,131,2,0,89 42
+tabrepo-binary,colleges_usnews,NeuralNetTorch,131,2,0,90 41
+tabrepo-binary,colleges_usnews,RandomForest,131,2,0,92 39
+tabrepo-binary,colleges_usnews,XGBoost,131,2,0,91 40
+tabrepo-binary,cpu_act,CatBoost,820,2,0,786 34
+tabrepo-binary,cpu_act,ExtraTrees,820,2,0,780 40
+tabrepo-binary,cpu_act,LightGBM,820,2,0,789 31
+tabrepo-binary,cpu_act,LinearModel,820,2,0,774 46
+tabrepo-binary,cpu_act,NeuralNetFastAI,820,2,0,779 41
+tabrepo-binary,cpu_act,NeuralNetTorch,820,2,0,785 35
+tabrepo-binary,cpu_act,RandomForest,820,2,0,783 37
+tabrepo-binary,cpu_act,XGBoost,820,2,0,784 36
+tabrepo-binary,cpu_small,CatBoost,820,2,0,768 52
+tabrepo-binary,cpu_small,ExtraTrees,820,2,0,759 61
+tabrepo-binary,cpu_small,LightGBM,820,2,0,766 54
+tabrepo-binary,cpu_small,LinearModel,820,2,0,744 76
+tabrepo-binary,cpu_small,NeuralNetFastAI,820,2,0,756 64
+tabrepo-binary,cpu_small,NeuralNetTorch,820,2,0,755 65
+tabrepo-binary,cpu_small,RandomForest,820,2,0,766 54
+tabrepo-binary,cpu_small,XGBoost,820,2,0,768 52
+tabrepo-binary,credit-g,CatBoost,100,2,0,82 18
+tabrepo-binary,credit-g,ExtraTrees,100,2,0,80 20
+tabrepo-binary,credit-g,LightGBM,100,2,0,80 20
+tabrepo-binary,credit-g,LinearModel,100,2,0,79 21
+tabrepo-binary,credit-g,NeuralNetFastAI,100,2,0,80 20
+tabrepo-binary,credit-g,NeuralNetTorch,100,2,0,76 24
+tabrepo-binary,credit-g,RandomForest,100,2,0,79 21
+tabrepo-binary,credit-g,XGBoost,100,2,0,77 23
+tabrepo-binary,cylinder-bands,CatBoost,54,2,0,45 9
+tabrepo-binary,cylinder-bands,ExtraTrees,54,2,1,46 8
+tabrepo-binary,cylinder-bands,LightGBM,54,2,0,46 8
+tabrepo-binary,cylinder-bands,LinearModel,54,2,0,44 10
+tabrepo-binary,cylinder-bands,NeuralNetFastAI,54,2,0,47 7
+tabrepo-binary,cylinder-bands,NeuralNetTorch,54,2,0,48 6
+tabrepo-binary,cylinder-bands,RandomForest,54,2,0,49 5
+tabrepo-binary,cylinder-bands,XGBoost,54,2,0,46 8
+tabrepo-binary,delta_ailerons,CatBoost,713,2,0,674 39
+tabrepo-binary,delta_ailerons,ExtraTrees,713,2,0,674 39
+tabrepo-binary,delta_ailerons,LightGBM,713,2,0,672 41
+tabrepo-binary,delta_ailerons,LinearModel,713,2,0,669 44
+tabrepo-binary,delta_ailerons,NeuralNetFastAI,713,2,0,672 41
+tabrepo-binary,delta_ailerons,NeuralNetTorch,713,2,0,673 40
+tabrepo-binary,delta_ailerons,RandomForest,713,2,0,673 40
+tabrepo-binary,delta_ailerons,XGBoost,713,2,0,675 38
+tabrepo-binary,delta_elevators,CatBoost,952,2,0,843 109
+tabrepo-binary,delta_elevators,ExtraTrees,952,2,0,837 115
+tabrepo-binary,delta_elevators,LightGBM,952,2,0,847 105
+tabrepo-binary,delta_elevators,LinearModel,952,2,0,839 113
+tabrepo-binary,delta_elevators,NeuralNetFastAI,952,2,0,835 117
+tabrepo-binary,delta_elevators,NeuralNetTorch,952,2,0,835 117
+tabrepo-binary,delta_elevators,RandomForest,952,2,0,831 121
+tabrepo-binary,delta_elevators,XGBoost,952,2,0,840 112
+tabrepo-binary,diabetes,CatBoost,77,2,0,64 13
+tabrepo-binary,diabetes,ExtraTrees,77,2,0,66 11
+tabrepo-binary,diabetes,LightGBM,77,2,0,64 13
+tabrepo-binary,diabetes,LinearModel,77,2,0,64 13
+tabrepo-binary,diabetes,NeuralNetFastAI,77,2,0,63 14
+tabrepo-binary,diabetes,NeuralNetTorch,77,2,0,64 13
+tabrepo-binary,diabetes,RandomForest,77,2,0,64 13
+tabrepo-binary,diabetes,XGBoost,77,2,0,62 15
+tabrepo-binary,dresses-sales,CatBoost,50,2,0,30 20
+tabrepo-binary,dresses-sales,ExtraTrees,50,2,0,29 21
+tabrepo-binary,dresses-sales,LightGBM,50,2,0,30 20
+tabrepo-binary,dresses-sales,LinearModel,50,2,0,33 17
+tabrepo-binary,dresses-sales,NeuralNetFastAI,50,2,0,34 16
+tabrepo-binary,dresses-sales,NeuralNetTorch,50,2,0,31 19
+tabrepo-binary,dresses-sales,RandomForest,50,2,0,29 21
+tabrepo-binary,dresses-sales,XGBoost,50,2,0,30 20
+tabrepo-binary,eeg-eye-state,CatBoost,1498,2,0,1436 62
+tabrepo-binary,eeg-eye-state,ExtraTrees,1498,2,3,1411 87
+tabrepo-binary,eeg-eye-state,LightGBM,1498,2,0,1431 67
+tabrepo-binary,eeg-eye-state,LinearModel,1498,2,0,947 551
+tabrepo-binary,eeg-eye-state,NeuralNetFastAI,1498,2,0,1229 269
+tabrepo-binary,eeg-eye-state,NeuralNetTorch,1498,2,0,1470 28
+tabrepo-binary,eeg-eye-state,RandomForest,1498,2,4,1400 98
+tabrepo-binary,eeg-eye-state,XGBoost,1498,2,0,1429 69
+tabrepo-binary,electricity,CatBoost,4532,2,0,4295 237
+tabrepo-binary,electricity,ExtraTrees,4532,2,4,4117 415
+tabrepo-binary,electricity,LightGBM,4532,2,0,4299 233
+tabrepo-binary,electricity,LinearModel,4532,2,0,3427 1105
+tabrepo-binary,electricity,NeuralNetFastAI,4532,2,0,3824 708
+tabrepo-binary,electricity,NeuralNetTorch,4532,2,0,3951 581
+tabrepo-binary,electricity,RandomForest,4532,2,3,4214 318
+tabrepo-binary,electricity,XGBoost,4532,2,0,4300 232
+tabrepo-binary,fri_c0_1000_5,CatBoost,100,2,0,91 9
+tabrepo-binary,fri_c0_1000_5,ExtraTrees,100,2,0,89 11
+tabrepo-binary,fri_c0_1000_5,LightGBM,100,2,0,91 9
+tabrepo-binary,fri_c0_1000_5,LinearModel,100,2,0,89 11
+tabrepo-binary,fri_c0_1000_5,NeuralNetFastAI,100,2,0,94 6
+tabrepo-binary,fri_c0_1000_5,NeuralNetTorch,100,2,0,91 9
+tabrepo-binary,fri_c0_1000_5,RandomForest,100,2,0,93 7
+tabrepo-binary,fri_c0_1000_5,XGBoost,100,2,0,88 12
+tabrepo-binary,fri_c0_500_5,CatBoost,50,2,0,42 8
+tabrepo-binary,fri_c0_500_5,ExtraTrees,50,2,0,40 10
+tabrepo-binary,fri_c0_500_5,LightGBM,50,2,0,43 7
+tabrepo-binary,fri_c0_500_5,LinearModel,50,2,0,39 11
+tabrepo-binary,fri_c0_500_5,NeuralNetFastAI,50,2,0,42 8
+tabrepo-binary,fri_c0_500_5,NeuralNetTorch,50,2,0,43 7
+tabrepo-binary,fri_c0_500_5,RandomForest,50,2,0,39 11
+tabrepo-binary,fri_c0_500_5,XGBoost,50,2,0,40 10
+tabrepo-binary,fri_c1_1000_50,CatBoost,100,2,0,90 10
+tabrepo-binary,fri_c1_1000_50,ExtraTrees,100,2,0,93 7
+tabrepo-binary,fri_c1_1000_50,LightGBM,100,2,0,87 13
+tabrepo-binary,fri_c1_1000_50,LinearModel,100,2,0,67 33
+tabrepo-binary,fri_c1_1000_50,NeuralNetFastAI,100,2,0,90 10
+tabrepo-binary,fri_c1_1000_50,NeuralNetTorch,100,2,0,84 16
+tabrepo-binary,fri_c1_1000_50,RandomForest,100,2,0,91 9
+tabrepo-binary,fri_c1_1000_50,XGBoost,100,2,0,90 10
+tabrepo-binary,fri_c2_1000_25,CatBoost,100,2,0,92 8
+tabrepo-binary,fri_c2_1000_25,ExtraTrees,100,2,0,88 12
+tabrepo-binary,fri_c2_1000_25,LightGBM,100,2,0,89 11
+tabrepo-binary,fri_c2_1000_25,LinearModel,100,2,0,70 30
+tabrepo-binary,fri_c2_1000_25,NeuralNetFastAI,100,2,0,89 11
+tabrepo-binary,fri_c2_1000_25,NeuralNetTorch,100,2,0,90 10
+tabrepo-binary,fri_c2_1000_25,RandomForest,100,2,0,89 11
+tabrepo-binary,fri_c2_1000_25,XGBoost,100,2,0,89 11
+tabrepo-binary,fri_c2_500_50,CatBoost,50,2,0,42 8
+tabrepo-binary,fri_c2_500_50,ExtraTrees,50,2,0,41 9
+tabrepo-binary,fri_c2_500_50,LightGBM,50,2,0,44 6
+tabrepo-binary,fri_c2_500_50,LinearModel,50,2,0,35 15
+tabrepo-binary,fri_c2_500_50,NeuralNetFastAI,50,2,0,44 6
+tabrepo-binary,fri_c2_500_50,NeuralNetTorch,50,2,0,40 10
+tabrepo-binary,fri_c2_500_50,RandomForest,50,2,0,41 9
+tabrepo-binary,fri_c2_500_50,XGBoost,50,2,0,42 8
+tabrepo-binary,fri_c3_1000_10,CatBoost,100,2,0,93 7
+tabrepo-binary,fri_c3_1000_10,ExtraTrees,100,2,0,95 5
+tabrepo-binary,fri_c3_1000_10,LightGBM,100,2,0,92 8
+tabrepo-binary,fri_c3_1000_10,LinearModel,100,2,0,72 28
+tabrepo-binary,fri_c3_1000_10,NeuralNetFastAI,100,2,0,94 6
+tabrepo-binary,fri_c3_1000_10,NeuralNetTorch,100,2,0,95 5
+tabrepo-binary,fri_c3_1000_10,RandomForest,100,2,0,94 6
+tabrepo-binary,fri_c3_1000_10,XGBoost,100,2,0,94 6
+tabrepo-binary,fri_c3_1000_25,CatBoost,100,2,0,91 9
+tabrepo-binary,fri_c3_1000_25,ExtraTrees,100,2,0,92 8
+tabrepo-binary,fri_c3_1000_25,LightGBM,100,2,0,96 4
+tabrepo-binary,fri_c3_1000_25,LinearModel,100,2,0,65 35
+tabrepo-binary,fri_c3_1000_25,NeuralNetFastAI,100,2,0,96 4
+tabrepo-binary,fri_c3_1000_25,NeuralNetTorch,100,2,0,94 6
+tabrepo-binary,fri_c3_1000_25,RandomForest,100,2,1,91 9
+tabrepo-binary,fri_c3_1000_25,XGBoost,100,2,0,93 7
+tabrepo-binary,fri_c3_500_10,CatBoost,50,2,0,43 7
+tabrepo-binary,fri_c3_500_10,ExtraTrees,50,2,0,43 7
+tabrepo-binary,fri_c3_500_10,LightGBM,50,2,0,40 10
+tabrepo-binary,fri_c3_500_10,LinearModel,50,2,0,37 13
+tabrepo-binary,fri_c3_500_10,NeuralNetFastAI,50,2,0,42 8
+tabrepo-binary,fri_c3_500_10,NeuralNetTorch,50,2,0,45 5
+tabrepo-binary,fri_c3_500_10,RandomForest,50,2,0,42 8
+tabrepo-binary,fri_c3_500_10,XGBoost,50,2,0,43 7
+tabrepo-binary,fri_c3_500_50,CatBoost,50,2,0,42 8
+tabrepo-binary,fri_c3_500_50,ExtraTrees,50,2,2,41 9
+tabrepo-binary,fri_c3_500_50,LightGBM,50,2,0,44 6
+tabrepo-binary,fri_c3_500_50,LinearModel,50,2,0,28 22
+tabrepo-binary,fri_c3_500_50,NeuralNetFastAI,50,2,0,34 16
+tabrepo-binary,fri_c3_500_50,NeuralNetTorch,50,2,0,34 16
+tabrepo-binary,fri_c3_500_50,RandomForest,50,2,0,43 7
+tabrepo-binary,fri_c3_500_50,XGBoost,50,2,0,44 6
+tabrepo-binary,fri_c4_500_100,CatBoost,50,2,0,45 5
+tabrepo-binary,fri_c4_500_100,ExtraTrees,50,2,0,42 8
+tabrepo-binary,fri_c4_500_100,LightGBM,50,2,0,45 5
+tabrepo-binary,fri_c4_500_100,LinearModel,50,2,0,30 20
+tabrepo-binary,fri_c4_500_100,NeuralNetFastAI,50,2,0,29 21
+tabrepo-binary,fri_c4_500_100,NeuralNetTorch,50,2,0,36 14
+tabrepo-binary,fri_c4_500_100,RandomForest,50,2,0,44 6
+tabrepo-binary,fri_c4_500_100,XGBoost,50,2,0,44 6
+tabrepo-binary,fried,CatBoost,4077,2,0,3795 282
+tabrepo-binary,fried,ExtraTrees,4077,2,8,3751 326
+tabrepo-binary,fried,LightGBM,4077,2,0,3789 288
+tabrepo-binary,fried,LinearModel,4077,2,0,3425 652
+tabrepo-binary,fried,NeuralNetFastAI,4077,2,0,3811 266
+tabrepo-binary,fried,NeuralNetTorch,4077,2,0,3814 263
+tabrepo-binary,fried,RandomForest,4077,2,0,3731 346
+tabrepo-binary,fried,XGBoost,4077,2,0,3806 271
+tabrepo-binary,gina,CatBoost,316,2,0,304 12
+tabrepo-binary,gina,ExtraTrees,316,2,0,298 18
+tabrepo-binary,gina,LightGBM,316,2,0,303 13
+tabrepo-binary,gina,LinearModel,316,2,0,268 48
+tabrepo-binary,gina,NeuralNetFastAI,316,2,0,306 10
+tabrepo-binary,gina,NeuralNetTorch,316,2,0,309 7
+tabrepo-binary,gina,RandomForest,316,2,2,298 18
+tabrepo-binary,gina,XGBoost,316,2,0,302 14
+tabrepo-binary,hill-valley,CatBoost,122,2,0,71 51
+tabrepo-binary,hill-valley,ExtraTrees,122,2,1,71 51
+tabrepo-binary,hill-valley,LightGBM,122,2,0,74 48
+tabrepo-binary,hill-valley,LinearModel,122,2,0,111 11
+tabrepo-binary,hill-valley,NeuralNetFastAI,122,2,0,111 11
+tabrepo-binary,hill-valley,NeuralNetTorch,122,2,0,111 11
+tabrepo-binary,hill-valley,RandomForest,122,2,1,77 45
+tabrepo-binary,hill-valley,XGBoost,122,2,0,73 49
+tabrepo-binary,hiva_agnostic,CatBoost,423,2,0,409 14
+tabrepo-binary,hiva_agnostic,ExtraTrees,423,2,0,409 14
+tabrepo-binary,hiva_agnostic,LightGBM,423,2,0,409 14
+tabrepo-binary,hiva_agnostic,LinearModel,423,2,0,402 21
+tabrepo-binary,hiva_agnostic,NeuralNetFastAI,423,2,0,402 21
+tabrepo-binary,hiva_agnostic,NeuralNetTorch,423,2,0,404 19
+tabrepo-binary,hiva_agnostic,RandomForest,423,2,0,409 14
+tabrepo-binary,hiva_agnostic,XGBoost,423,2,0,410 13
+tabrepo-binary,houses,CatBoost,2064,2,0,2044 20
+tabrepo-binary,houses,ExtraTrees,2064,2,0,2043 21
+tabrepo-binary,houses,LightGBM,2064,2,0,2036 28
+tabrepo-binary,houses,LinearModel,2064,2,0,1999 65
+tabrepo-binary,houses,NeuralNetFastAI,2064,2,0,2036 28
+tabrepo-binary,houses,NeuralNetTorch,2064,2,0,2038 26
+tabrepo-binary,houses,RandomForest,2064,2,0,2040 24
+tabrepo-binary,houses,XGBoost,2064,2,0,2042 22
+tabrepo-binary,ilpd,CatBoost,59,2,0,42 17
+tabrepo-binary,ilpd,ExtraTrees,59,2,0,43 16
+tabrepo-binary,ilpd,LightGBM,59,2,0,43 16
+tabrepo-binary,ilpd,LinearModel,59,2,0,38 21
+tabrepo-binary,ilpd,NeuralNetFastAI,59,2,0,38 21
+tabrepo-binary,ilpd,NeuralNetTorch,59,2,0,38 21
+tabrepo-binary,ilpd,RandomForest,59,2,0,41 18
+tabrepo-binary,ilpd,XGBoost,59,2,0,43 16
+tabrepo-binary,jasmine,CatBoost,299,2,0,241 58
+tabrepo-binary,jasmine,ExtraTrees,299,2,0,244 55
+tabrepo-binary,jasmine,LightGBM,299,2,0,243 56
+tabrepo-binary,jasmine,LinearModel,299,2,0,237 62
+tabrepo-binary,jasmine,NeuralNetFastAI,299,2,0,241 58
+tabrepo-binary,jasmine,NeuralNetTorch,299,2,0,239 60
+tabrepo-binary,jasmine,RandomForest,299,2,0,247 52
+tabrepo-binary,jasmine,XGBoost,299,2,0,247 52
+tabrepo-binary,jm1,CatBoost,1089,2,0,889 200
+tabrepo-binary,jm1,ExtraTrees,1089,2,0,890 199
+tabrepo-binary,jm1,LightGBM,1089,2,0,893 196
+tabrepo-binary,jm1,LinearModel,1089,2,0,889 200
+tabrepo-binary,jm1,NeuralNetFastAI,1089,2,0,897 192
+tabrepo-binary,jm1,NeuralNetTorch,1089,2,0,888 201
+tabrepo-binary,jm1,RandomForest,1089,2,0,896 193
+tabrepo-binary,jm1,XGBoost,1089,2,0,893 196
+tabrepo-binary,kc1,CatBoost,211,2,0,184 27
+tabrepo-binary,kc1,ExtraTrees,211,2,0,184 27
+tabrepo-binary,kc1,LightGBM,211,2,0,185 26
+tabrepo-binary,kc1,LinearModel,211,2,0,180 31
+tabrepo-binary,kc1,NeuralNetFastAI,211,2,0,184 27
+tabrepo-binary,kc1,NeuralNetTorch,211,2,0,179 32
+tabrepo-binary,kc1,RandomForest,211,2,0,183 28
+tabrepo-binary,kc1,XGBoost,211,2,0,185 26
+tabrepo-binary,kc2,CatBoost,53,2,0,41 12
+tabrepo-binary,kc2,ExtraTrees,53,2,0,42 11
+tabrepo-binary,kc2,LightGBM,53,2,0,42 11
+tabrepo-binary,kc2,LinearModel,53,2,0,43 10
+tabrepo-binary,kc2,NeuralNetFastAI,53,2,0,42 11
+tabrepo-binary,kc2,NeuralNetTorch,53,2,0,41 12
+tabrepo-binary,kc2,RandomForest,53,2,0,41 12
+tabrepo-binary,kc2,XGBoost,53,2,0,42 11
+tabrepo-binary,kdd_el_nino-small,CatBoost,79,2,0,73 6
+tabrepo-binary,kdd_el_nino-small,ExtraTrees,79,2,0,74 5
+tabrepo-binary,kdd_el_nino-small,LightGBM,79,2,0,73 6
+tabrepo-binary,kdd_el_nino-small,LinearModel,79,2,0,72 7
+tabrepo-binary,kdd_el_nino-small,NeuralNetFastAI,79,2,0,75 4
+tabrepo-binary,kdd_el_nino-small,NeuralNetTorch,79,2,0,72 7
+tabrepo-binary,kdd_el_nino-small,RandomForest,79,2,0,74 5
+tabrepo-binary,kdd_el_nino-small,XGBoost,79,2,0,74 5
+tabrepo-binary,kdd_internet_usage,CatBoost,1011,2,0,911 100
+tabrepo-binary,kdd_internet_usage,ExtraTrees,1011,2,0,893 118
+tabrepo-binary,kdd_internet_usage,LightGBM,1011,2,0,904 107
+tabrepo-binary,kdd_internet_usage,LinearModel,1011,2,0,889 122
+tabrepo-binary,kdd_internet_usage,NeuralNetFastAI,1011,2,0,897 114
+tabrepo-binary,kdd_internet_usage,NeuralNetTorch,1011,2,0,900 111
+tabrepo-binary,kdd_internet_usage,RandomForest,1011,2,0,898 113
+tabrepo-binary,kdd_internet_usage,XGBoost,1011,2,0,908 103
+tabrepo-binary,kick,CatBoost,7299,2,0,6594 705
+tabrepo-binary,kick,ExtraTrees,7299,2,0,6555 744
+tabrepo-binary,kick,LightGBM,7299,2,0,6584 715
+tabrepo-binary,kick,LinearModel,7299,2,0,6553 746
+tabrepo-binary,kick,NeuralNetFastAI,7299,2,0,6586 713
+tabrepo-binary,kick,NeuralNetTorch,7299,2,0,6590 709
+tabrepo-binary,kick,RandomForest,7299,2,0,6572 727
+tabrepo-binary,kick,XGBoost,7299,2,0,6596 703
+tabrepo-binary,kin8nm,CatBoost,820,2,0,733 87
+tabrepo-binary,kin8nm,ExtraTrees,820,2,0,697 123
+tabrepo-binary,kin8nm,LightGBM,820,2,0,730 90
+tabrepo-binary,kin8nm,LinearModel,820,2,0,598 222
+tabrepo-binary,kin8nm,NeuralNetFastAI,820,2,0,741 79
+tabrepo-binary,kin8nm,NeuralNetTorch,820,2,0,749 71
+tabrepo-binary,kin8nm,RandomForest,820,2,2,696 124
+tabrepo-binary,kin8nm,XGBoost,820,2,0,723 97
+tabrepo-binary,madeline,CatBoost,314,2,0,273 41
+tabrepo-binary,madeline,ExtraTrees,314,2,0,266 48
+tabrepo-binary,madeline,LightGBM,314,2,0,272 42
+tabrepo-binary,madeline,LinearModel,314,2,0,185 129
+tabrepo-binary,madeline,NeuralNetFastAI,314,2,0,225 89
+tabrepo-binary,madeline,NeuralNetTorch,314,2,0,235 79
+tabrepo-binary,madeline,RandomForest,314,2,1,267 47
+tabrepo-binary,madeline,XGBoost,314,2,0,272 42
+tabrepo-binary,madelon,CatBoost,260,2,0,226 34
+tabrepo-binary,madelon,ExtraTrees,260,2,4,227 33
+tabrepo-binary,madelon,LightGBM,260,2,0,231 29
+tabrepo-binary,madelon,LinearModel,260,2,0,153 107
+tabrepo-binary,madelon,NeuralNetFastAI,260,2,0,188 72
+tabrepo-binary,madelon,NeuralNetTorch,260,2,0,178 82
+tabrepo-binary,madelon,RandomForest,260,2,0,221 39
+tabrepo-binary,madelon,XGBoost,260,2,0,229 31
+tabrepo-binary,mammography,CatBoost,1119,2,0,1106 13
+tabrepo-binary,mammography,ExtraTrees,1119,2,0,1104 15
+tabrepo-binary,mammography,LightGBM,1119,2,0,1105 14
+tabrepo-binary,mammography,LinearModel,1119,2,0,1097 22
+tabrepo-binary,mammography,NeuralNetFastAI,1119,2,0,1102 17
+tabrepo-binary,mammography,NeuralNetTorch,1119,2,0,1103 16
+tabrepo-binary,mammography,RandomForest,1119,2,0,1105 14
+tabrepo-binary,mammography,XGBoost,1119,2,0,1106 13
+tabrepo-binary,mc1,CatBoost,947,2,0,942 5
+tabrepo-binary,mc1,ExtraTrees,947,2,0,942 5
+tabrepo-binary,mc1,LightGBM,947,2,0,942 5
+tabrepo-binary,mc1,LinearModel,947,2,0,940 7
+tabrepo-binary,mc1,NeuralNetFastAI,947,2,0,942 5
+tabrepo-binary,mc1,NeuralNetTorch,947,2,0,940 7
+tabrepo-binary,mc1,RandomForest,947,2,0,942 5
+tabrepo-binary,mc1,XGBoost,947,2,0,942 5
+tabrepo-binary,meta,CatBoost,53,2,0,51 2
+tabrepo-binary,meta,ExtraTrees,53,2,0,47 6
+tabrepo-binary,meta,LightGBM,53,2,0,50 3
+tabrepo-binary,meta,LinearModel,53,2,0,51 2
+tabrepo-binary,meta,NeuralNetFastAI,53,2,0,46 7
+tabrepo-binary,meta,NeuralNetTorch,53,2,0,51 2
+tabrepo-binary,meta,RandomForest,53,2,0,49 4
+tabrepo-binary,meta,XGBoost,53,2,0,50 3
+tabrepo-binary,mozilla4,CatBoost,1555,2,0,1483 72
+tabrepo-binary,mozilla4,ExtraTrees,1555,2,0,1485 70
+tabrepo-binary,mozilla4,LightGBM,1555,2,0,1488 67
+tabrepo-binary,mozilla4,LinearModel,1555,2,0,1449 106
+tabrepo-binary,mozilla4,NeuralNetFastAI,1555,2,0,1441 114
+tabrepo-binary,mozilla4,NeuralNetTorch,1555,2,0,1463 92
+tabrepo-binary,mozilla4,RandomForest,1555,2,0,1483 72
+tabrepo-binary,mozilla4,XGBoost,1555,2,0,1485 70
+tabrepo-binary,no2,CatBoost,50,2,0,31 19
+tabrepo-binary,no2,ExtraTrees,50,2,0,31 19
+tabrepo-binary,no2,LightGBM,50,2,0,33 17
+tabrepo-binary,no2,LinearModel,50,2,0,26 24
+tabrepo-binary,no2,NeuralNetFastAI,50,2,0,31 19
+tabrepo-binary,no2,NeuralNetTorch,50,2,0,33 17
+tabrepo-binary,no2,RandomForest,50,2,0,30 20
+tabrepo-binary,no2,XGBoost,50,2,0,30 20
+tabrepo-binary,nomao,CatBoost,3447,2,0,3364 83
+tabrepo-binary,nomao,ExtraTrees,3447,2,4,3331 116
+tabrepo-binary,nomao,LightGBM,3447,2,0,3364 83
+tabrepo-binary,nomao,LinearModel,3447,2,0,3276 171
+tabrepo-binary,nomao,NeuralNetFastAI,3447,2,0,3336 111
+tabrepo-binary,nomao,NeuralNetTorch,3447,2,0,3328 119
+tabrepo-binary,nomao,RandomForest,3447,2,2,3345 102
+tabrepo-binary,nomao,XGBoost,3447,2,0,3363 84
+tabrepo-binary,numerai28_6,CatBoost,9632,2,0,4965 4667
+tabrepo-binary,numerai28_6,ExtraTrees,9632,2,0,4973 4659
+tabrepo-binary,numerai28_6,LightGBM,9632,2,0,4941 4691
+tabrepo-binary,numerai28_6,LinearModel,9632,2,0,5010 4622
+tabrepo-binary,numerai28_6,NeuralNetFastAI,9632,2,0,5004 4628
+tabrepo-binary,numerai28_6,NeuralNetTorch,9632,2,0,5036 4596
+tabrepo-binary,numerai28_6,RandomForest,9632,2,0,4946 4686
+tabrepo-binary,numerai28_6,XGBoost,9632,2,0,4943 4689
+tabrepo-binary,ozone-level-8hr,CatBoost,254,2,0,240 14
+tabrepo-binary,ozone-level-8hr,ExtraTrees,254,2,0,240 14
+tabrepo-binary,ozone-level-8hr,LightGBM,254,2,0,240 14
+tabrepo-binary,ozone-level-8hr,LinearModel,254,2,0,238 16
+tabrepo-binary,ozone-level-8hr,NeuralNetFastAI,254,2,0,239 15
+tabrepo-binary,ozone-level-8hr,NeuralNetTorch,254,2,0,240 14
+tabrepo-binary,ozone-level-8hr,RandomForest,254,2,0,241 13
+tabrepo-binary,ozone-level-8hr,XGBoost,254,2,0,241 13
+tabrepo-binary,parity5_plus_5,CatBoost,113,2,0,113 0
+tabrepo-binary,parity5_plus_5,ExtraTrees,113,2,1,109 4
+tabrepo-binary,parity5_plus_5,LightGBM,113,2,0,113 0
+tabrepo-binary,parity5_plus_5,LinearModel,113,2,0,48 65
+tabrepo-binary,parity5_plus_5,NeuralNetFastAI,113,2,0,113 0
+tabrepo-binary,parity5_plus_5,NeuralNetTorch,113,2,0,113 0
+tabrepo-binary,parity5_plus_5,RandomForest,113,2,0,108 5
+tabrepo-binary,parity5_plus_5,XGBoost,113,2,0,113 0
+tabrepo-binary,pbcseq,CatBoost,195,2,0,172 23
+tabrepo-binary,pbcseq,ExtraTrees,195,2,0,164 31
+tabrepo-binary,pbcseq,LightGBM,195,2,0,173 22
+tabrepo-binary,pbcseq,LinearModel,195,2,0,130 65
+tabrepo-binary,pbcseq,NeuralNetFastAI,195,2,0,154 41
+tabrepo-binary,pbcseq,NeuralNetTorch,195,2,0,157 38
+tabrepo-binary,pbcseq,RandomForest,195,2,1,170 25
+tabrepo-binary,pbcseq,XGBoost,195,2,0,174 21
+tabrepo-binary,pc1,CatBoost,111,2,0,106 5
+tabrepo-binary,pc1,ExtraTrees,111,2,0,106 5
+tabrepo-binary,pc1,LightGBM,111,2,0,106 5
+tabrepo-binary,pc1,LinearModel,111,2,0,105 6
+tabrepo-binary,pc1,NeuralNetFastAI,111,2,0,106 5
+tabrepo-binary,pc1,NeuralNetTorch,111,2,0,105 6
+tabrepo-binary,pc1,RandomForest,111,2,0,106 5
+tabrepo-binary,pc1,XGBoost,111,2,0,106 5
+tabrepo-binary,pc2,CatBoost,559,2,0,557 2
+tabrepo-binary,pc2,ExtraTrees,559,2,0,557 2
+tabrepo-binary,pc2,LightGBM,559,2,0,557 2
+tabrepo-binary,pc2,LinearModel,559,2,0,557 2
+tabrepo-binary,pc2,NeuralNetFastAI,559,2,0,557 2
+tabrepo-binary,pc2,NeuralNetTorch,559,2,0,557 2
+tabrepo-binary,pc2,RandomForest,559,2,0,557 2
+tabrepo-binary,pc2,XGBoost,559,2,0,557 2
+tabrepo-binary,pc3,CatBoost,157,2,0,140 17
+tabrepo-binary,pc3,ExtraTrees,157,2,0,140 17
+tabrepo-binary,pc3,LightGBM,157,2,0,141 16
+tabrepo-binary,pc3,LinearModel,157,2,0,137 20
+tabrepo-binary,pc3,NeuralNetFastAI,157,2,0,141 16
+tabrepo-binary,pc3,NeuralNetTorch,157,2,0,141 16
+tabrepo-binary,pc3,RandomForest,157,2,1,139 18
+tabrepo-binary,pc3,XGBoost,157,2,0,138 19
+tabrepo-binary,pc4,CatBoost,146,2,0,133 13
+tabrepo-binary,pc4,ExtraTrees,146,2,0,132 14
+tabrepo-binary,pc4,LightGBM,146,2,0,133 13
+tabrepo-binary,pc4,LinearModel,146,2,0,132 14
+tabrepo-binary,pc4,NeuralNetFastAI,146,2,0,137 9
+tabrepo-binary,pc4,NeuralNetTorch,146,2,0,129 17
+tabrepo-binary,pc4,RandomForest,146,2,0,133 13
+tabrepo-binary,pc4,XGBoost,146,2,0,133 13
+tabrepo-binary,philippine,CatBoost,584,2,0,447 137
+tabrepo-binary,philippine,ExtraTrees,584,2,0,448 136
+tabrepo-binary,philippine,LightGBM,584,2,0,456 128
+tabrepo-binary,philippine,LinearModel,584,2,0,422 162
+tabrepo-binary,philippine,NeuralNetFastAI,584,2,0,428 156
+tabrepo-binary,philippine,NeuralNetTorch,584,2,0,426 158
+tabrepo-binary,philippine,RandomForest,584,2,0,445 139
+tabrepo-binary,philippine,XGBoost,584,2,0,461 123
+tabrepo-binary,phoneme,CatBoost,541,2,0,485 56
+tabrepo-binary,phoneme,ExtraTrees,541,2,0,492 49
+tabrepo-binary,phoneme,LightGBM,541,2,0,490 51
+tabrepo-binary,phoneme,LinearModel,541,2,0,406 135
+tabrepo-binary,phoneme,NeuralNetFastAI,541,2,0,479 62
+tabrepo-binary,phoneme,NeuralNetTorch,541,2,0,487 54
+tabrepo-binary,phoneme,RandomForest,541,2,1,491 50
+tabrepo-binary,phoneme,XGBoost,541,2,0,492 49
+tabrepo-binary,pm10,CatBoost,50,2,0,37 13
+tabrepo-binary,pm10,ExtraTrees,50,2,0,32 18
+tabrepo-binary,pm10,LightGBM,50,2,0,34 16
+tabrepo-binary,pm10,LinearModel,50,2,0,25 25
+tabrepo-binary,pm10,NeuralNetFastAI,50,2,0,25 25
+tabrepo-binary,pm10,NeuralNetTorch,50,2,0,27 23
+tabrepo-binary,pm10,RandomForest,50,2,0,36 14
+tabrepo-binary,pm10,XGBoost,50,2,0,33 17
+tabrepo-binary,pollen,CatBoost,385,2,0,191 194
+tabrepo-binary,pollen,ExtraTrees,385,2,0,183 202
+tabrepo-binary,pollen,LightGBM,385,2,0,207 178
+tabrepo-binary,pollen,LinearModel,385,2,0,190 195
+tabrepo-binary,pollen,NeuralNetFastAI,385,2,0,200 185
+tabrepo-binary,pollen,NeuralNetTorch,385,2,0,196 189
+tabrepo-binary,pollen,RandomForest,385,2,0,190 195
+tabrepo-binary,pollen,XGBoost,385,2,0,188 197
+tabrepo-binary,puma32H,CatBoost,820,2,0,744 76
+tabrepo-binary,puma32H,ExtraTrees,820,2,0,735 85
+tabrepo-binary,puma32H,LightGBM,820,2,0,730 90
+tabrepo-binary,puma32H,LinearModel,820,2,0,526 294
+tabrepo-binary,puma32H,NeuralNetFastAI,820,2,0,760 60
+tabrepo-binary,puma32H,NeuralNetTorch,820,2,0,758 62
+tabrepo-binary,puma32H,RandomForest,820,2,0,728 92
+tabrepo-binary,puma32H,XGBoost,820,2,0,735 85
+tabrepo-binary,puma8NH,CatBoost,820,2,0,689 131
+tabrepo-binary,puma8NH,ExtraTrees,820,2,0,692 128
+tabrepo-binary,puma8NH,LightGBM,820,2,0,690 130
+tabrepo-binary,puma8NH,LinearModel,820,2,0,677 143
+tabrepo-binary,puma8NH,NeuralNetFastAI,820,2,0,692 128
+tabrepo-binary,puma8NH,NeuralNetTorch,820,2,0,691 129
+tabrepo-binary,puma8NH,RandomForest,820,2,0,690 130
+tabrepo-binary,puma8NH,XGBoost,820,2,0,690 130
+tabrepo-binary,qsar-biodeg,CatBoost,106,2,0,93 13
+tabrepo-binary,qsar-biodeg,ExtraTrees,106,2,0,93 13
+tabrepo-binary,qsar-biodeg,LightGBM,106,2,0,95 11
+tabrepo-binary,qsar-biodeg,LinearModel,106,2,0,92 14
+tabrepo-binary,qsar-biodeg,NeuralNetFastAI,106,2,0,91 15
+tabrepo-binary,qsar-biodeg,NeuralNetTorch,106,2,0,93 13
+tabrepo-binary,qsar-biodeg,RandomForest,106,2,0,93 13
+tabrepo-binary,qsar-biodeg,XGBoost,106,2,0,94 12
+tabrepo-binary,ringnorm,CatBoost,740,2,0,726 14
+tabrepo-binary,ringnorm,ExtraTrees,740,2,0,722 18
+tabrepo-binary,ringnorm,LightGBM,740,2,0,727 13
+tabrepo-binary,ringnorm,LinearModel,740,2,0,572 168
+tabrepo-binary,ringnorm,NeuralNetFastAI,740,2,0,724 16
+tabrepo-binary,ringnorm,NeuralNetTorch,740,2,0,725 15
+tabrepo-binary,ringnorm,RandomForest,740,2,0,706 34
+tabrepo-binary,ringnorm,XGBoost,740,2,0,724 16
+tabrepo-binary,rmftsa_ladata,CatBoost,51,2,0,47 4
+tabrepo-binary,rmftsa_ladata,ExtraTrees,51,2,0,47 4
+tabrepo-binary,rmftsa_ladata,LightGBM,51,2,0,46 5
+tabrepo-binary,rmftsa_ladata,LinearModel,51,2,0,48 3
+tabrepo-binary,rmftsa_ladata,NeuralNetFastAI,51,2,0,49 2
+tabrepo-binary,rmftsa_ladata,NeuralNetTorch,51,2,0,47 4
+tabrepo-binary,rmftsa_ladata,RandomForest,51,2,0,45 6
+tabrepo-binary,rmftsa_ladata,XGBoost,51,2,0,47 4
+tabrepo-binary,spambase,CatBoost,461,2,0,439 22
+tabrepo-binary,spambase,ExtraTrees,461,2,0,437 24
+tabrepo-binary,spambase,LightGBM,461,2,0,433 28
+tabrepo-binary,spambase,LinearModel,461,2,0,427 34
+tabrepo-binary,spambase,NeuralNetFastAI,461,2,0,432 29
+tabrepo-binary,spambase,NeuralNetTorch,461,2,0,433 28
+tabrepo-binary,spambase,RandomForest,461,2,0,433 28
+tabrepo-binary,spambase,XGBoost,461,2,0,429 32
+tabrepo-binary,sylvine,CatBoost,513,2,0,481 32
+tabrepo-binary,sylvine,ExtraTrees,513,2,0,483 30
+tabrepo-binary,sylvine,LightGBM,513,2,0,483 30
+tabrepo-binary,sylvine,LinearModel,513,2,0,458 55
+tabrepo-binary,sylvine,NeuralNetFastAI,513,2,0,481 32
+tabrepo-binary,sylvine,NeuralNetTorch,513,2,0,477 36
+tabrepo-binary,sylvine,RandomForest,513,2,0,476 37
+tabrepo-binary,sylvine,XGBoost,513,2,0,481 32
+tabrepo-binary,tokyo1,CatBoost,96,2,0,88 8
+tabrepo-binary,tokyo1,ExtraTrees,96,2,0,90 6
+tabrepo-binary,tokyo1,LightGBM,96,2,0,88 8
+tabrepo-binary,tokyo1,LinearModel,96,2,0,87 9
+tabrepo-binary,tokyo1,NeuralNetFastAI,96,2,0,89 7
+tabrepo-binary,tokyo1,NeuralNetTorch,96,2,0,92 4
+tabrepo-binary,tokyo1,RandomForest,96,2,0,89 7
+tabrepo-binary,tokyo1,XGBoost,96,2,0,88 8
+tabrepo-binary,twonorm,CatBoost,740,2,0,723 17
+tabrepo-binary,twonorm,ExtraTrees,740,2,1,725 15
+tabrepo-binary,twonorm,LightGBM,740,2,0,725 15
+tabrepo-binary,twonorm,LinearModel,740,2,0,726 14
+tabrepo-binary,twonorm,NeuralNetFastAI,740,2,0,724 16
+tabrepo-binary,twonorm,NeuralNetTorch,740,2,0,725 15
+tabrepo-binary,twonorm,RandomForest,740,2,0,724 16
+tabrepo-binary,twonorm,XGBoost,740,2,0,723 17
+tabrepo-binary,visualizing_soil,CatBoost,865,2,0,865 0
+tabrepo-binary,visualizing_soil,ExtraTrees,865,2,0,865 0
+tabrepo-binary,visualizing_soil,LightGBM,865,2,0,865 0
+tabrepo-binary,visualizing_soil,LinearModel,865,2,0,865 0
+tabrepo-binary,visualizing_soil,NeuralNetFastAI,865,2,0,865 0
+tabrepo-binary,visualizing_soil,NeuralNetTorch,865,2,0,865 0
+tabrepo-binary,visualizing_soil,RandomForest,865,2,0,865 0
+tabrepo-binary,visualizing_soil,XGBoost,865,2,0,865 0
+tabrepo-binary,wilt,CatBoost,484,2,0,475 9
+tabrepo-binary,wilt,ExtraTrees,484,2,0,473 11
+tabrepo-binary,wilt,LightGBM,484,2,0,473 11
+tabrepo-binary,wilt,LinearModel,484,2,0,471 13
+tabrepo-binary,wilt,NeuralNetFastAI,484,2,0,476 8
+tabrepo-binary,wilt,NeuralNetTorch,484,2,0,475 9
+tabrepo-binary,wilt,RandomForest,484,2,0,474 10
+tabrepo-binary,wilt,XGBoost,484,2,0,472 12
+tabrepo-binary,wind,CatBoost,658,2,0,568 90
+tabrepo-binary,wind,ExtraTrees,658,2,0,569 89
+tabrepo-binary,wind,LightGBM,658,2,0,575 83
+tabrepo-binary,wind,LinearModel,658,2,0,563 95
+tabrepo-binary,wind,NeuralNetFastAI,658,2,0,580 78
+tabrepo-binary,wind,NeuralNetTorch,658,2,0,578 80
+tabrepo-binary,wind,RandomForest,658,2,0,573 85
+tabrepo-binary,wind,XGBoost,658,2,0,573 85

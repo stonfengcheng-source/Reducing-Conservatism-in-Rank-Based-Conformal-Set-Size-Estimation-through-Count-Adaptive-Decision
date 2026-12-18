@@ -1,0 +1,83 @@
+[
+  {
+    "N": 200,
+    "n": 100,
+    "k": 91,
+    "max_K": 1000,
+    "lo": 150,
+    "hi": 199,
+    "central": [
+      ".862",
+      ".937"
+    ],
+    "denominator": 1000000000000000000,
+    "lower": 31669063042056910,
+    "upper": 31669063042156878,
+    "outer_risk_upper": 31612953524031849,
+    "derivative_lower": 14972570971024907,
+    "derivative_transfer_upper": 22654829661029,
+    "conditional_budget_lower": 156324843361,
+    "conditional_cost_upper": 144778802295,
+    "cost_upper": 54959185721,
+    "leaves": {
+      "outside": 185,
+      "derivative": 3,
+      "conditional": 9,
+      "cost": 66
+    }
+  },
+  {
+    "N": 1000,
+    "n": 500,
+    "k": 451,
+    "max_K": 1000,
+    "lo": 837,
+    "hi": 952,
+    "central": [
+      ".88315",
+      ".9166"
+    ],
+    "denominator": 1000000000000000000,
+    "lower": 31407689770317918,
+    "upper": 31407689770417118,
+    "outer_risk_upper": 31360514766674119,
+    "derivative_lower": 8336513296350966,
+    "derivative_transfer_upper": 16819193962365,
+    "conditional_budget_lower": 67067774092,
+    "conditional_cost_upper": 67013324268,
+    "cost_upper": 46989536857,
+    "leaves": {
+      "outside": 210,
+      "derivative": 8,
+      "conditional": 60,
+      "cost": 124
+    }
+  },
+  {
+    "N": 5000,
+    "n": 2500,
+    "k": 2251,
+    "max_K": 1000,
+    "lo": 4359,
+    "hi": 4628,
+    "central": [
+      ".893015",
+      ".90698"
+    ],
+    "denominator": 1000000000000000000,
+    "lower": 31357860920540126,
+    "upper": 31357860920639846,
+    "outer_risk_upper": 31338944807330937,
+    "derivative_lower": 4288599191830258,
+    "derivative_transfer_upper": 16221411212958,
+    "conditional_budget_lower": 18062565445,
+    "conditional_cost_upper": 18011176267,
+    "cost_upper": 18898975570,
+    "leaves": {
+      "outside": 259,
+      "derivative": 10,
+      "conditional": 23,
+      "cost": 133
+    }
+  }
+]

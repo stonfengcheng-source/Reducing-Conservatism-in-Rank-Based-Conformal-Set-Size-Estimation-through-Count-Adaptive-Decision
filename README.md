@@ -27,3 +27,30 @@ Run `python cifar10/pooled.py` with Python 3 to pool the [Restricted results](ci
 ## Data
 
 [CIFAR-10](https://www.cs.toronto.edu/~kriz/cifar.html) by Krizhevsky, Nair and Hinton. The public tables contain aggregate errors. Raw probabilities, test labels and model weights are omitted.
+
+## Rank-based estimation
+
+Run `python reproduce.py` from the repository root with Python 3.12. It pools stored table-level MSEs for 1,159 binary and 632 multiclass CalArena prediction tables. The main design uses 5,000 evaluation samples and 2,500 calibration samples at 90% target coverage. Each table has equal weight. The Restricted RMSE is 0.06299 labels for binary tasks and 0.08509 for multiclass tasks. Conditional reduces the number of multiclass tables with RMSE of at least one label from 164 to 17 relative to Minimax.
+
+To estimate expected set size from a new histogram of true-label ranks, use the following example. The histogram lists counts in order from first to last rank.
+
+```python
+from reproduce import estimate
+print(estimate([4578, 422], "Restricted"))
+print(estimate([4400, 400, 200], "Conditional"))
+```
+
+The stored decisions cover N = 200, 1,000 and 5,000 with half-size calibration and 90% target coverage. See [data sources](reproduction/DATA.md) and the [intermediate rank rule](reproduction/study/ADAPTIVE_RANK.md).
+
+## Numerical certificates
+
+Run from the repository root with assertions enabled. The first calculation uses NumPy. Larger designs can take substantially longer.
+
+```sh
+cd reproduction
+python study/decision_proof.py --max-N 200 --out sample_bounds.json
+python study/smooth_proof.py --out restricted_bounds.json
+python study/adaptive_rank.py --out rank_bounds.json
+```
+
+This release contains selected estimates, numerical certificates and aggregate results. The pooling scripts read saved errors. They do not retrain networks or regenerate individual prediction tables.

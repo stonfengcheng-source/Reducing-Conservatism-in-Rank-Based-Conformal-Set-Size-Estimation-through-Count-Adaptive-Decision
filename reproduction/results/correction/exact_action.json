@@ -1,0 +1,74 @@
+[
+  {
+    "N": 200,
+    "n": 100,
+    "k": 91,
+    "checks": [
+      {
+        "side": 0,
+        "leaves": 300,
+        "margin": 2063587251,
+        "tail_margin": 965133292689178
+      },
+      {
+        "side": 1,
+        "leaves": 204,
+        "margin": 2679582625,
+        "tail_margin": 6244640073798190
+      }
+    ],
+    "denominator": 1000000000000000000,
+    "action_floor": 152732709592977560,
+    "action_ceil": 836427705871251112,
+    "integrated_floor": 26945756125763960,
+    "ratio_floor_thousandths": 6054
+  },
+  {
+    "N": 1000,
+    "n": 500,
+    "k": 451,
+    "checks": [
+      {
+        "side": 0,
+        "leaves": 305,
+        "margin": 1767250769,
+        "tail_margin": 1964428178600975
+      },
+      {
+        "side": 1,
+        "leaves": 245,
+        "margin": 1820745657,
+        "tail_margin": 3643530868956881
+      }
+    ],
+    "denominator": 1000000000000000000,
+    "action_floor": 158089845844996739,
+    "action_ceil": 837555568826962647,
+    "integrated_floor": 26463699896369857,
+    "ratio_floor_thousandths": 13032
+  },
+  {
+    "N": 5000,
+    "n": 2500,
+    "k": 2251,
+    "checks": [
+      {
+        "side": 0,
+        "leaves": 301,
+        "margin": 2135296666,
+        "tail_margin": 2436054936046263
+      },
+      {
+        "side": 1,
+        "leaves": 263,
+        "margin": 5152849562,
+        "tail_margin": 2556886444169396
+      }
+    ],
+    "denominator": 1000000000000000000,
+    "action_floor": 159768660563050184,
+    "action_ceil": 838328831250423728,
+    "integrated_floor": 26170124014325849,
+    "ratio_floor_thousandths": 28705
+  }
+]
