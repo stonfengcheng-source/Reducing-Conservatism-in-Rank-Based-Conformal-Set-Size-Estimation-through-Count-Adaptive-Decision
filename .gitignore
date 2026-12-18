@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+reproduction/replay/
+cifar10/recheck/
+**/data/
+*.pt
+*.pth
+*.zip
+.env
