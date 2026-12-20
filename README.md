@@ -6,11 +6,12 @@ How many labels will a classifier return after fresh calibration? This repositor
 
 ## Quick start
 
-Use Python 3.12 from the repository root. The first two commands use only the standard library and pool saved errors.
+Use Python 3.12 from the repository root. These commands use only the standard library and summarize saved errors.
 
 ```sh
 python reproduce.py
 python cifar10/pooled.py
+python task_check.py
 ```
 
 To estimate expected set size on a new rank histogram, supply counts from best to worst rank. The example uses 5,000 evaluation cases, 2,500 future calibration cases and 90% target coverage.
@@ -22,6 +23,23 @@ print(estimate([4400, 400, 200], "Conditional"))
 ```
 
 The lookup tables in this API support evaluation sizes of 200, 1,000 and 5,000 with calibration size N/2 and 90% coverage. Restricted uses a count-specific decision under a worst-case MSE limit. Conditional uses intermediate ranks to decide whether to apply a correction.
+
+## Table 11 — Multiclass task-weighted RMSE
+
+Run [`python task_check.py`](task_check.py) to reproduce Table 11 for N = 5,000 evaluation cases, n = 2,500 calibration cases and target coverage p = 0.90. The script reads [the saved per-model errors](reproduction/results/mse.csv) and prints the table below. No training or downloads are needed.
+
+| Scale | Sample | Tasks | Minimax | Conditional | Lower | Tied | Higher |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Labels | All | 80 | 18.63485 | 0.32768 | 73 | 1 | 6 |
+| Labels | No ImageNet | 79 | 4.06240 | 0.32908 | 72 | 1 | 6 |
+| Normalized | All | 80 | 0.13582 | 0.04490 | 73 | 1 | 6 |
+| Normalized | No ImageNet | 79 | 0.13544 | 0.04518 | 72 | 1 | 6 |
+
+The full sample contains 632 multiclass prediction tables from 80 tasks. Excluding the eight ImageNet tables leaves 624 tables from 79 tasks. Each task is one `(suite, dataset)` pair.
+
+- **Labels** uses the saved mean squared errors (MSEs). **Normalized** divides each MSE by (K − 1)², where K is the number of classes.
+- For each estimator, average the MSEs within each task, give each task equal weight, then take the square root. Round only the final RMSE to five decimal places.
+- **Lower**, **Tied** and **Higher** compare the task-level MSE of Conditional with Minimax on each scale. Absolute differences of at most 10⁻¹² count as ties.
 
 ## Recompute results on CPU
 
